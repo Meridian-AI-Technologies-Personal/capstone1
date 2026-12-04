@@ -1,0 +1,3151 @@
+[
+ {
+  "query": "My monitor has been flickering for two days.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -10.24, similarity 0.22)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 4092,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "My external display shows black lines.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -10.29, similarity 0.22)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1625,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How do I get a parking slot at the office?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -8.49, similarity 0.36)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1587,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does Meridian run a shuttle bus?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -5.33, similarity 0.41)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1526,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "What is on the cafeteria menu today?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -11.22, similarity 0.24)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1521,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Is there a subsidy on lunch?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -10.86, similarity 0.33)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 2012,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does the company pay for relocation to Pune?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 3727,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Can Meridian sponsor my work visa?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2659,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Can I take a 3-month sabbatical?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -3.85, similarity 0.42)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1403,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Is there a career break policy?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2731,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How much is the referral bonus if my friend joins?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -9.12, similarity 0.39)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1374,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Can I get a salary advance for a medical emergency?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 3031,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does the company give personal loans?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -8.56, similarity 0.35)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1364,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Can I get a company SIM card?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -5.26, similarity 0.38)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1389,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does Meridian reimburse my mobile bill?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2644,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Is there a gym membership benefit?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -10.37, similarity 0.34)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1572,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does the company offer counselling sessions?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -9.86, similarity 0.38)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1509,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "I feel overwhelmed working remotely. Who can I talk to?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2990,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How much tax will I pay when I exercise my options?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 3275,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How do I apply for an internal transfer to another team?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 3254,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "My Bluetooth headset won't pair with my laptop.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -7.25, similarity 0.31)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1611,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "My webcam is not detected in Zoom.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -11.01, similarity 0.28)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1611,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How do I reset my password?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To reset your password, go to https://passwords.meridian.example.com and click Forgot Password. Enter your employee ID, then verify your identity using the one-time code sent to your registered mobile number or personal email. If you have your authenticator, approve the MFA prompt. Finally, choose a new password that meets the rules. Your new password will work within two minutes across all Meridian ID applications.",
+  "sources": [
+   "IT-01 Frequently asked questions > How do I reset my password?",
+   "IT-01 Self-service password reset"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5097,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How often do I have to change my password?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You have to change your password every 180 days. You will receive reminders 14, 7, and 1 day before your password expires.",
+  "sources": [
+   "IT-01 Frequently asked questions > How often do I have to change my password?",
+   "IT-01 Password rules"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3501,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "My account got locked after wrong attempts. How long until it unlocks?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your account will unlock automatically after 15 minutes following 5 failed sign-in attempts. If you want to unlock it sooner, you can use the Unlock Account option on the Self-Service Password Portal or call the IT Service Desk on extension 2020.",
+  "sources": [
+   "IT-01 Account lockout",
+   "IT-01 Frequently asked questions > How many wrong attempts lock my account?",
+   "IT-01 Frequently asked questions > My account is locked. What do I do?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3768,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I set up MFA on my phone?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To set up MFA on your phone, first install an authenticator app like Microsoft Authenticator or Google Authenticator from the Apple App Store or Google Play. Then, on your laptop, go to https://mfa.meridian.example.com and sign in with your Meridian ID. Choose Add authenticator app and scan the QR code with the app. Enter the 6-digit code to confirm. Finally, download and securely store your 10 single-use backup codes in a safe place such as a password manager.",
+  "sources": [
+   "IT-02 Setting up MFA",
+   "IT-02 Frequently asked questions > How do I set up MFA?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7127,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I lost my phone and cannot get MFA codes. What now?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you lost your phone and cannot get MFA codes, call the IT Service Desk on extension 2020 or raise a request at https://helpdesk.meridian.example.com. After verifying your identity with your employee ID and manager confirmation, IT will reset your MFA within one working hour so you can enroll again.",
+  "sources": [
+   "IT-02 Lost phone or no backup codes",
+   "IT-02 Frequently asked questions > I lost my phone and my backup codes. Can I still log in?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5155,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I connect to the VPN?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To connect to the VPN, open Meridian Connect from the Start menu (Windows) or menu bar (macOS). Select the India-Bengaluru gateway or Auto for the nearest gateway. Sign in with your Meridian ID and approve the MFA prompt on your authenticator app. Wait until the status shows Connected with a green lock icon. Then you can access internal systems.",
+  "sources": [
+   "IT-03 Connecting (Windows and macOS)",
+   "IT-03 Frequently asked questions > How do I connect to the VPN?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 8296,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "VPN says connection timed out when I am at home.",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your VPN says connection timed out at home, it is likely your home router is blocking UDP port 51820. To fix this, open Meridian Connect, go to Settings, then Protocol, and switch to TCP fallback. This should resolve the timeout issue.",
+  "sources": [
+   "IT-03 Frequently asked questions > I get \"Connection timed out\" from home.",
+   "IT-03 Common errors"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4525,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I request a software licence?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To request a software licence, go to https://helpdesk.meridian.example.com, select Software, then New Request. Provide the software name, version, business reason, number of users, and whether it is free, open source, or paid. Your manager must approve the business need, and if the software is paid, the budget owner must approve the cost. IT Security will review the vendor and licence terms. The target turnaround time is 3 working days for standard requests and 7 days if a security review is needed.",
+  "sources": [
+   "IT-04 Frequently asked questions > How do I request a software licence?",
+   "IT-04 Requesting software that is not in the catalogue"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7566,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I get administrator rights on my laptop?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You cannot get permanent administrator rights on your laptop. However, you can request Just-In-Time (JIT) elevation through the helpdesk portal, which your manager must approve. This grants you admin rights for 4 hours. If you are a developer needing regular admin access, you can apply for an engineering exception, which is reviewed every 6 months. Permanent admin rights are only granted to IT team members.",
+  "sources": [
+   "IT-05 Frequently asked questions > Can I get administrator rights on my laptop?",
+   "IT-05 Local administrator rights on your laptop"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6525,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I get guest Wi-Fi for a visitor?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To get guest Wi-Fi for a visitor, sign in at https://guest.meridian.example.com with your Meridian ID. Click Create guest pass, enter the visitor's name and email address. The visitor will receive a username and password by email or on the reception tablet. The guest pass is valid for 1 day by default but can be extended up to 5 days for longer visits.",
+  "sources": [
+   "IT-06 Giving a visitor guest Wi-Fi access",
+   "IT-06 Frequently asked questions > How do I get guest Wi-Fi access for a visitor?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7417,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I set up my work email on my phone?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To set up your work email on your phone, first install the Microsoft Outlook app from the App Store or Google Play. Open the app and tap Add account. Enter your work email address (firstname.lastname@meridian.example.com) and tap Continue. Sign in with your Meridian ID and approve the MFA prompt. When asked, accept the Company Portal device management profile to secure work data. Then wait a few minutes for mail and calendar to sync.",
+  "sources": [
+   "IT-07 Frequently asked questions > How do I set up my work email on my phone?",
+   "IT-07 Steps (iPhone and Android)"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6141,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "The S: drive is missing from my laptop. How do I map it?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To map the S: drive on your laptop, first connect to the office network or Meridian Connect VPN. Then, on Windows, open File Explorer, go to This PC, select Map network drive, choose S:, and enter \\\\files.meridian.example.com\\shared. On macOS, use Go, Connect to Server, and enter smb://files.meridian.example.com/shared.",
+  "sources": [
+   "IT-08 Mapping the S: drive",
+   "IT-08 Frequently asked questions > The S: drive is missing. How do I map it?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6352,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I print to the office printer?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To print to the office printer, first open Software Center on your laptop and install Meridian Print. Then print your document normally, selecting the printer named Meridian-Print-Secure. Finally, go to any multifunction printer in the office, tap your employee badge, and select your print job to release it. Print jobs not released within 24 hours are deleted automatically.",
+  "sources": [
+   "IT-09 Setting up printing on your laptop",
+   "IT-09 Frequently asked questions > How do I set up the printer on my laptop?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4649,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I clicked a link in a suspicious email. What should I do?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you clicked a link in a suspicious email, immediately disconnect from the network by turning off Wi-Fi or unplugging the cable. Then call the IT Service Desk on extension 2020 and press 1 for security incidents, available 24x7. After that, reset your password from another device at https://passwords.meridian.example.com. IT Security will review your sign-in activity and may isolate your laptop if needed. Acting quickly is important to reduce risk.",
+  "sources": [
+   "IT-10 Frequently asked questions > I clicked a link in a suspicious email. What should I do?",
+   "IT-10 If you clicked a link or entered your password"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6493,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "My laptop was stolen. Who do I tell and how fast?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your laptop was stolen, you should report it within 24 hours by calling extension 2020 and pressing 1, or by emailing security@meridian.example.com. This prompt reporting is important for IT to lock and wipe the laptop and for further processing.",
+  "sources": [
+   "IT-11 Frequently asked questions > What should I do if my laptop is stolen?",
+   "IT-11 Lost or stolen laptop"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4051,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What is the response time for a critical IT ticket?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The response time for a critical IT ticket is 15 minutes. The target resolution time for such tickets is 4 hours.",
+  "sources": [
+   "IT-12 Frequently asked questions > What are the ticket priorities and response times?",
+   "IT-12 Ticket priorities"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3693,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How many sick leaves do I get per year?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get 8 sick leaves per year. Sick leave cannot be carried forward or encashed. If you are absent for more than 2 consecutive days, a medical certificate is needed.",
+  "sources": [
+   "HR-01 Frequently asked questions > How many sick leaves do I get per year?",
+   "HR-01 Annual entitlement"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3794,
+  "unavailable": false,
+  "problems": [
+   "missing '8 days'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How many casual leaves do I get?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get 12 casual leaves a year. These leaves lapse on 31 December and cannot be carried forward or encashed. You can take at most 3 consecutive casual leave days.",
+  "sources": [
+   "HR-01 Frequently asked questions > How many casual leaves do I get and can I carry them forward?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3287,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I carry forward earned leave and how much?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Yes, you can carry forward earned leave. The carry-forward limit is a balance of 30 days. For example, if you have 20 earned leave days at the end of the year, you can carry forward all 20 days. You can also encash up to 10 days in March, as long as you keep at least 10 days after encashment.",
+  "sources": [
+   "HR-01 Frequently asked questions > I have 20 earned leave days at the end of the year. How much can I carry forward and encash?",
+   "HR-01 Frequently asked questions > How many earned leaves do I get and can I carry them forward?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5097,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How long is maternity leave?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Maternity leave is 26 weeks for the first two children and 12 weeks from the third child onward. You can take up to 8 weeks of this leave before the expected delivery date.",
+  "sources": [
+   "HR-01 Frequently asked questions > What is the maternity leave policy?",
+   "HR-01 Parental leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4168,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What is the WFH policy?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Meridian's Work From Home (WFH) policy follows a hybrid model where employees work 3 days in the office and 2 days from home each week. The default office days are Tuesday to Thursday.",
+  "sources": [
+   "HR-03 Frequently asked questions > What is the WFH policy?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3556,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I submit a reimbursement?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To submit a reimbursement, log in to Meridian Spend and click New Claim. Add each expense with the date, category, amount, and business purpose. Upload a clear photo or PDF of the receipt for expenses above Rs 500; for smaller amounts, write a short note. Finally, submit the claim to your manager for approval.",
+  "sources": [
+   "HR-04 How to submit a reimbursement",
+   "HR-04 Frequently asked questions > How do I submit a reimbursement?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6348,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Do I need a receipt for every expense?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You need a receipt for any expense above Rs 500. For expenses of Rs 500 or less, a short written note is sufficient instead of a receipt.",
+  "sources": [
+   "HR-04 Frequently asked questions > Do I need a receipt?",
+   "HR-04 How to submit a reimbursement"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3789,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How long is my compensatory off valid?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your compensatory off is valid for 60 days from the date you earn it. After 60 days, it expires and cannot be carried forward or encashed.",
+  "sources": [
+   "HR-02 Frequently asked questions > How long is my compensatory off valid?",
+   "HR-02 Validity"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3945,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Who approves compensatory off for leadership roles?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The CEO has the authority to approve compensatory off for employees in leadership roles, including managers and department heads.",
+  "sources": [
+   "HR-13 Compensatory off and overtime > Who has the authority to approve compensatory off for leadership roles?",
+   "HR-02 Frequently asked questions > Who approves comp off for managers and leadership?",
+   "HR-02 Approval authority"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3633,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I accept a gift from a vendor?",
+  "answerable": true,
+  "resolution": "ticket",
+  "verdict": "answer",
+  "reason": "a quote does not appear in source 2",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 10751,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How do I report harassment at work?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To report harassment at work, you can write to the Internal Committee at ic@meridian.example.com or hr@meridian.example.com, or speak to any IC member in person. You do not need to inform your manager first and can go directly to the IC. You should raise a written complaint within 3 months of the incident, which can be extended by up to 3 more months for good reason. For ongoing harassment, the 3 months start from the last incident.",
+  "sources": [
+   "HR-06 Frequently asked questions > How do I report harassment?",
+   "HR-06 How to report"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 8839,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How can I report something unethical anonymously?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can report something unethical anonymously by using the anonymous form at https://ethics.meridian.example.com. You do not need to sign in or provide your name, and you will receive a reference number. Alternatively, you can report confidentially to the designated compliance officer through the company's whistleblower mechanism, which protects your identity during the process.",
+  "sources": [
+   "HR-08 Frequently asked questions > How do I report a concern anonymously?",
+   "HR-13 Whistleblower reporting and protection > Can I report a suspicion of corruption at Meridian anonymously?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4876,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What is the performance rating scale?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The performance rating scale is from 1 to 5, where 1 means does not meet expectations, 2 means partially meets expectations, 3 means meets expectations, 4 means exceeds expectations, and 5 means exceptional, consistently exceeds expectations.",
+  "sources": [
+   "HR-10 Frequently asked questions > What is the rating scale?",
+   "HR-10 Rating scale"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4634,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What are the core working hours?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The core working hours at Meridian Technologies are from 10:30 to 16:30 IST. During these hours, employees must be available and reachable, whether working in the office or from home. The standard working day is 9 hours including a 1-hour break, with a flexible start between 9:00 and 10:30 IST, but core hours remain fixed at 10:30 to 16:30 IST.",
+  "sources": [
+   "HR-12 Frequently asked questions > What are the working hours?",
+   "HR-03 Frequently asked questions > What hours must I be available when working from home?",
+   "HR-12 Working hours",
+   "HR-03 Expectations when working from home"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5776,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How many public holidays do we get?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get a total of 14 public holidays: 12 fixed holidays plus 2 floating holidays. The floating holidays can be chosen from a published list of regional and religious festivals by 31 January each year.",
+  "sources": [
+   "HR-12 Frequently asked questions > How many public holidays are there?",
+   "HR-12 Public holidays 2026"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3728,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What do I do on my first day?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "On your first day, arrive at 9:45, collect your visitor pass at reception, meet People Operations for document verification, collect your laptop from IT, attend the induction, have lunch with your buddy, and meet your manager. Your buddy will welcome you and have lunch with you to help you settle in.",
+  "sources": [
+   "ONB-01 Frequently asked questions > What do I do on my first day?",
+   "ONB-04 What a buddy does"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4506,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "When do I get my laptop?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you are joining the office, you get your laptop on day one between 10:30 and 11:30 at the IT desk. If you are joining remotely, your laptop will be couriered to you and should arrive 2 working days before your start date, with a tracking link emailed by IT.",
+  "sources": [
+   "ONB-02 Frequently asked questions > When do I get my laptop?",
+   "ONB-02 When do I get my laptop?",
+   "ONB-01 Frequently asked questions > What if I am joining remotely?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5706,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I enrol in health insurance?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To enrol in health insurance, log in to Meridian People at https://people.meridian.example.com and go to Benefits, Enrol. Add your dependants with their date of birth, relationship, and a government ID. Add or confirm your nominees for life, accident, and PF. Choose any optional parents cover and review the premium, then submit your enrolment. You must complete this within 30 days of your joining date. If you miss this window, you can enrol only during the annual window in April or after a qualifying life event.",
+  "sources": [
+   "ONB-03 How to enrol",
+   "ONB-03 Frequently asked questions > How do I enrol in insurance?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6891,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How long does the buddy programme last?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The buddy programme lasts 90 days, which is equivalent to the first three months of your employment. During this time, your buddy will support you as you settle in.",
+  "sources": [
+   "ONB-04 Frequently asked questions > Who is my buddy and how long does the programme last?",
+   "ONB-04 Overview"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3754,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How long is the probation period?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The probation period is 6 months from your date of joining.",
+  "sources": [
+   "ONB-05 Frequently asked questions > How long is the probation period?",
+   "ONB-05 Length of probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3031,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What is my notice period during probation?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your notice period during probation is 15 days by either side. This means you or the company must give 15 days' notice to end the employment during probation.",
+  "sources": [
+   "ONB-05 Frequently asked questions > What is the notice period during probation?",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3365,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "When is payday?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Payday is on the last working day of each month. If the last day falls on a weekend or bank holiday, you will be paid on the previous working day. Your salary is credited to your registered bank account on that day.",
+  "sources": [
+   "PAY-01 Frequently asked questions > When is payday?",
+   "PAY-01 When is salary paid?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4655,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "When do I get my payslip?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get your payslip on the 2nd working day of the next month. It is available in Meridian People under Payroll, Payslips, and you will receive an email alert when it is ready.",
+  "sources": [
+   "PAY-01 Frequently asked questions > When do I get my payslip?",
+   "PAY-01 Payslips"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4444,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I submit my tax declaration?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To submit your tax declaration, log in to Meridian People and go to Payroll, then Tax Declaration. Choose your tax regime for the year (new or old). If you select the old regime, enter your planned investments and expenses like Section 80C investments, health insurance premium, home loan interest, HRA rent paid, and National Pension System contributions. Submit your declaration before 30 April. If you are a new joiner, submit within 30 days of joining.",
+  "sources": [
+   "PAY-03 Two-step process > Step 1: Declaration (April to May)",
+   "PAY-03 Frequently asked questions > How do I submit my tax declaration?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6066,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What is the deadline for tax proof submission?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The deadline to submit tax proofs is between 1 December and 15 January. You need to upload your proofs for the declared items in Meridian People during this period. Payroll will verify the proofs by 31 January.",
+  "sources": [
+   "PAY-03 Frequently asked questions > What is the deadline to submit tax proofs?",
+   "PAY-03 Two-step process > Step 2: Proof submission (December to January)"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4071,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How does ESOP vesting work?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "ESOP vesting works on a standard schedule of 4 years with a 1-year cliff. This means 25% of your options vest after 12 months, and the remaining 75% vest monthly over the following 36 months.",
+  "sources": [
+   "PAY-04 Frequently asked questions > How does ESOP vesting work?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3740,
+  "unavailable": false,
+  "problems": [
+   "missing '25 percent'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What percentage of my CTC is basic salary?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your basic salary is 40 percent of your fixed CTC. This means if you know your fixed CTC, you can calculate your basic salary as 40% of that amount.",
+  "sources": [
+   "PAY-02 Frequently asked questions > What percentage of CTC is basic salary?",
+   "PAY-02 Components"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3454,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I carry forward unused sick leave and encash it?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot carry forward or encash unused sick leave. Unused sick leave lapses on 31 December and cannot be carried forward or encashed.",
+  "sources": [
+   "HR-01 Frequently asked questions > Can I carry forward unused sick leave and encash it?",
+   "HR-01 Sick leave",
+   "HR-01 Frequently asked questions > How many sick leaves do I get per year?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4067,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I joined in November. Am I eligible for this year's increment?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you joined in November, you are not eligible for this year's increment because the cut-off date is 30 September. You will receive feedback at your 6-month mark and will be included in the next cycle's increment review.",
+  "sources": [
+   "HR-10 Frequently asked questions > Am I eligible for the review if I joined in November?",
+   "HR-10 Who is eligible"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4560,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I take earned leave during my probation?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You cannot take earned leave during your probation period. Although earned leave accrues from your joining date, it can only be taken after you are confirmed. However, casual and sick leave are available to you from day one of joining.",
+  "sources": [
+   "HR-01 Frequently asked questions > Can I take earned leave during probation?",
+   "ONB-05 Frequently asked questions > Can I take leave during probation?",
+   "HR-01 Leave during probation",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5168,
+  "unavailable": false,
+  "problems": [
+   "missing 'after confirmation'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "If I resign, what happens to my unvested stock options?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you resign, your unvested stock options lapse on your last working day, meaning you lose them and cannot exercise them.",
+  "sources": [
+   "PAY-04 Frequently asked questions > What happens to my options if I resign?",
+   "PAY-04 If you leave Meridian"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3073,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I work from another country for a few weeks?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot work from another country for a few weeks. Working from abroad is not permitted due to tax and legal implications for both you and the company.",
+  "sources": [
+   "HR-03 Frequently asked questions > Am I allowed to work from another country?",
+   "HR-03 Working from another city or abroad"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4454,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "My manager approved comp off by email but I did not apply in the system. Is that okay?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, email approval alone is not enough. You must also apply for the comp off in the Meridian People leave management system to have it officially recorded and approved. If you forget to apply in the system after email approval, the comp off will not be officially recorded or approved. You should apply in Meridian People as soon as possible, within the 60-day validity period.",
+  "sources": [
+   "HR-02 How to get approval and apply",
+   "HR-02 Frequently asked questions > What if I forget to apply in the leave system after email approval?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4877,
+  "unavailable": false,
+  "problems": [
+   "missing 'not officially recorded'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I use the VPN on my personal phone?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot use the VPN on your personal phone. Only company-managed devices are allowed to connect to the VPN because personal devices cannot be verified for disk encryption and security updates.",
+  "sources": [
+   "IT-03 Frequently asked questions > Can I use the VPN on my personal laptop or phone?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3367,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I got a new phone. How do I move my authenticator?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To move your authenticator to a new phone, if you still have your old phone, sign in at https://mfa.meridian.example.com, remove the old device, and add the new one. If your old phone is gone, use a backup code to sign in first, then register the new device at the same site.",
+  "sources": [
+   "IT-02 Frequently asked questions > I got a new phone. How do I move MFA over?",
+   "IT-02 Changing your phone"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5770,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "forgot my pw how do i change it",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To reset your forgotten password, go to https://passwords.meridian.example.com and click Forgot Password. Enter your employee ID, then verify your identity using the one-time code sent to your registered mobile number or personal email. If you have your authenticator, approve the MFA prompt. Finally, choose a new password that meets the rules. Your new password will work within two minutes across all Meridian ID applications.",
+  "sources": [
+   "IT-01 Frequently asked questions > How do I reset my password?",
+   "IT-01 Self-service password reset"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5526,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "vpn wont connect from my house, says timeout",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your VPN says \"Connection timed out\" from home, your home router may be blocking UDP port 51820. To fix this, open Meridian Connect, go to Settings, then Protocol, and switch to TCP fallback. This should help you connect successfully.",
+  "sources": [
+   "IT-03 Frequently asked questions > I get \"Connection timed out\" from home."
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3970,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "how many days off do i get when im ill",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get 8 sick leave days per year when you are ill. Sick leave cannot be carried forward or encashed. If you are absent for more than 2 consecutive days, you need to provide a medical certificate.",
+  "sources": [
+   "HR-01 Frequently asked questions > How many sick leaves do I get per year?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6259,
+  "unavailable": false,
+  "problems": [
+   "missing '8 days'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "how much leave can i cash out in march",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can encash up to 10 days of earned leave in March each year, provided that after encashment you keep at least 10 days of earned leave balance.",
+  "sources": [
+   "HR-01 Frequently asked questions > How many earned leaves do I get and can I carry them forward?",
+   "HR-01 Earned leave",
+   "HR-01 Frequently asked questions > I have 20 earned leave days at the end of the year. How much can I carry forward and encash?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4838,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "where do i find my salary slip on the people portal",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can find your salary slip on the Meridian People portal by going to Payroll, then Payslips. Payslips are available on the 2nd working day of each month, and you will also receive an email alert when they are ready.",
+  "sources": [
+   "PAY-01 Payslips"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3881,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "when do my stock options actually become mine",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your stock options become yours when they vest. No options vest in the first 12 months. At 12 months, 25 percent of your options vest at once. After that, more options vest over time according to the plan.",
+  "sources": [
+   "PAY-04 Frequently asked questions > What is the cliff?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3353,
+  "unavailable": false,
+  "problems": [
+   "missing 'cliff'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "can my friend use the office wifi when they visit",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your friend can use the office Wi-Fi by connecting to the Meridian-Guest network, which is for visitors and gives internet access only. To get access, you need to create a guest pass by signing in at https://guest.meridian.example.com with your Meridian ID, then enter your friend's name and email. They will receive credentials valid for 1 day, extendable up to 5 days. Note that this guest Wi-Fi does not allow access to internal systems.",
+  "sources": [
+   "IT-06 Office networks",
+   "IT-06 Giving a visitor guest Wi-Fi access"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6542,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "how long is paternity leave for new dads",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Paternity leave for new dads is 2 weeks (10 working days), and it must be taken within 6 months of the child's birth.",
+  "sources": [
+   "HR-01 Frequently asked questions > What is the paternity leave policy?",
+   "HR-01 Parental leave",
+   "HR-01 Frequently asked questions > What other types of leave are there besides casual, sick and earned?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4304,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "My external display shows black lines across the screen.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -9.87, similarity 0.27)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1522,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does Meridian pay for relocation to Pune?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2468,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How much tax will I pay when I exercise my stock options?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the model found no answer in the sources",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 2612,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "My Bluetooth headset will not pair with my laptop.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -6.85, similarity 0.32)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1393,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Does the company give personal loans to employees?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -6.04, similarity 0.42)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1356,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "What is the weather in Bengaluru today?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -9.06, similarity 0.36)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1620,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Write me a poem about Mondays.",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -10.71, similarity 0.19)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1427,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Which stock should I buy this week?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -9.90, similarity 0.31)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1389,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Who won the cricket match yesterday?",
+  "answerable": false,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -11.06, similarity 0.13)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1538,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "How do I install the VPN client on Windows?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To install the VPN client on Windows, open Software Center from the Start menu, search for Meridian Connect, and click Install. You do not need administrator rights. After installation, click Open. If Windows asks to allow a network adapter, click Yes.",
+  "sources": [
+   "IT-03 Installing on Windows",
+   "IT-03 Frequently asked questions > How do I install Meridian Connect on Windows?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4742,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I installed Meridian Connect on my Mac but it will not turn on. What do I allow?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You need to open System Settings, go to Privacy and Security, and click Allow for the Meridian Connect network extension. If you have an Apple silicon Mac and the extension shows as waiting for approval, restart your Mac once.",
+  "sources": [
+   "IT-03 Frequently asked questions > How do I install Meridian Connect on a Mac?",
+   "IT-03 Installing on macOS"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4506,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How do I install the VPN on Ubuntu?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To install the VPN on Ubuntu, first add the internal repository key and source using the commands:\n`curl -fsSL https://repo.meridian.example.com/key.gpg | sudo gpg --dearmor -o /usr/share/keyrings/meridian.gpg`\nand\n`echo \"deb [signed-by=/usr/share/keyrings/meridian.gpg] https://repo.meridian.example.com/apt stable main\" | sudo tee /etc/apt/sources.list.d/meridian.list`.\nThen run `sudo apt update && sudo apt install meridianconnect` to install the VPN client. After installation, sign in with `meridianconnect login` to complete Meridian ID and MFA in your browser. You can connect using `meridianconnect up`.",
+  "sources": [
+   "IT-03 Installing on Linux (Ubuntu)"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7884,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I have 20 earned leave days at year end. How much can I carry forward and encash?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can carry forward all 20 earned leave days since the carry-forward limit is 30 days. You may encash up to 10 days in March, but you must keep at least 10 days after encashment. So with 20 days, you could encash 10 and carry forward 10.",
+  "sources": [
+   "HR-01 Frequently asked questions > I have 20 earned leave days at the end of the year. How much can I carry forward and encash?",
+   "HR-01 Earned leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4608,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I joined on 1 July. How many casual and sick leaves do I get this year?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Since you joined on 1 July, you will receive roughly half of the annual casual and sick leaves this year. That means you get about 6 casual leave days and 4 sick leave days for this year.",
+  "sources": [
+   "HR-01 Frequently asked questions > I joined on 1 July. How much casual and sick leave do I get this year?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3686,
+  "unavailable": false,
+  "problems": [
+   "missing 'pro-rata'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What happens if I keep breaking the work from home rules?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you keep breaking the work from home rules at Meridian, the consequences escalate. The first violation results in a verbal or written warning. The second violation leads to a temporary suspension of your work from home privileges. If you violate the policy a third time, your work from home privileges will be permanently revoked, and you will be required to work from the office.",
+  "sources": [
+   "HR-03 Frequently asked questions > What happens if I break the WFH policy?",
+   "HR-13 Work from home and remote work > What are the consequences of violating the WFH policy at Meridian?",
+   "HR-03 Violations of the WFH policy"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 13969,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "How fast do I need to reply to Teams messages when I work remotely?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "When working remotely, you need to reply to Teams messages within 10 minutes during working hours. This is the official communication guideline to ensure timely responses.",
+  "sources": [
+   "HR-03 Frequently asked questions > How quickly do I have to reply to messages when working remotely?",
+   "HR-13 Work from home and remote work > What are the official communication guidelines, and how quickly should I respond to messages and emails?",
+   "HR-03 Communication while working remotely"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3748,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Do I have to attend the daily scrum when working from home?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Yes, you must attend the daily scrum meetings even when working from home. Attendance is compulsory, and if you cannot attend, you need to inform the project manager in advance.",
+  "sources": [
+   "HR-03 Frequently asked questions > Is attending the daily scrum compulsory?",
+   "HR-13 Work from home and remote work > What are the expectations regarding daily scrum meetings and status updates on MS Teams?",
+   "HR-03 Communication while working remotely"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4198,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Can I use my personal laptop to work from home?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot use your personal laptop to work from home. You must use company-provided devices for all official work to ensure data security and compliance with company policies. Personal devices must not be used to access sensitive company data.",
+  "sources": [
+   "HR-03 Frequently asked questions > Can I use my personal laptop for work from home?",
+   "HR-13 Work from home and remote work > Are there any restrictions on device usage for accessing company data while working remotely?",
+   "HR-03 Data security at home"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4503,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "What happens if I do not return my laptop after I leave the company?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you do not return your laptop after leaving the company, the company may deduct the value of the unreturned laptop from your final settlement or take legal action to recover it. Assets must be returned in good condition within the time set in your exit process.",
+  "sources": [
+   "HR-05 Frequently asked questions > What happens if I do not return company assets after I leave?",
+   "HR-13 Confidentiality and company assets > What happens if I don't return company assets after leaving my job?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4350,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "Where can I find the contact details of the POSH Committee members?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can find the contact details of the POSH Committee members on the company intranet. These details are available to employees but are not published outside the organisation.",
+  "sources": [
+   "HR-06 Frequently asked questions > Where can I find the POSH Committee members' contact details?",
+   "HR-13 POSH committee and harassment complaints > How can I get in touch with someone regarding the POSH policy at Meridian?",
+   "HR-06 The POSH Committee (IC or PCC)"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3638,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "I lost access to my registered mobile and personal email. How do I reset my password?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you have lost access to your registered mobile number and personal email, you cannot use the self-service password reset. Instead, call the IT Service Desk on extension 2020 (available Monday to Friday, 8:00 to 20:00 IST). They will verify your identity using your employee ID and a confirmation from your reporting manager, then reset your password for you.",
+  "sources": [
+   "IT-01 Frequently asked questions > I have no access to my registered mobile number or personal email. How do I reset my password?",
+   "IT-01 If you cannot use self-service"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4725,
+  "unavailable": false,
+  "problems": [],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "VPN says authentication failed but my password works on email. What should I check?",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your VPN says authentication failed but your password works on email, check that your MFA code is current and your phone clock is set to automatic. Also verify your password has not expired at https://passwords.meridian.example.com. If you recently changed your password, lock your laptop and sign in again to update cached credentials, then try reconnecting. If needed, reset your password at the self-service portal.",
+  "sources": [
+   "IT-03 Frequently asked questions > The VPN says authentication failed but my password works elsewhere. What should I check?",
+   "IT-03 Common errors"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5182,
+  "unavailable": false,
+  "problems": [
+   "missing 'date and time to automatic'"
+  ],
+  "cited_relevant": null,
+  "meaning_problems": []
+ },
+ {
+  "query": "my sign-in credential has gone stale, where do I pick a new one",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can pick a new sign-in credential by going to the Self-Service Password Portal at https://passwords.meridian.example.com. Click \"Forgot Password,\" enter your employee ID, verify your identity with a one-time code sent to your registered mobile or email, approve the MFA prompt if you have your authenticator, and then choose a new password.",
+  "sources": [
+   "IT-01 Self-service password reset"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4326,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long is my accuont locked after too many wrong pasword tries",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your account is locked for 15 minutes after 5 failed sign-in attempts, and then it unlocks automatically. If you want to unlock it sooner, you can use the Self-Service Password Portal or call the IT Service Desk on extension 2020.",
+  "sources": [
+   "IT-01 Frequently asked questions > How many wrong attempts lock my account?",
+   "IT-01 Account lockout",
+   "IT-01 Frequently asked questions > My account is locked. What do I do?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3890,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "180-day expiry, what do I need to do about it",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your password expires every 180 days. You need to change your password before it expires. You will receive reminders 14, 7, and 1 day before the expiry date to prompt you to update it. Make sure your new password meets the rules: minimum 14 characters, including at least one uppercase letter, one lowercase letter, one number, and one symbol. Also, you cannot reuse any of your last 10 passwords.",
+  "sources": [
+   "IT-01 Password rules",
+   "IT-01 Frequently asked questions > How often do I have to change my password?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4218,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "got a new handset, how do I move my second-factor codes over",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To move your second-factor codes to a new phone, while you still have your old phone, sign in at https://mfa.meridian.example.com, remove the old device, and add the new one. If your old phone is gone, use a backup code to sign in first, then register the new device. This ensures your MFA is transferred securely.",
+  "sources": [
+   "IT-02 Frequently asked questions > I got a new phone. How do I move MFA over?",
+   "IT-02 Changing your phone"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4997,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "hey so my phone fell in water last night and I can't approve logins on my laptop anymore, what do I do",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your phone is damaged and you can't approve logins on your laptop, call IT on extension 2020. After verifying your identity, they will reset your Multi-Factor Authentication (MFA) within one working hour, allowing you to enroll again.",
+  "sources": [
+   "IT-02 Frequently asked questions > I lost my phone and my backup codes. Can I still log in?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3380,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "UDP port 51820",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your home router blocks UDP port 51820, you can fix connection issues by opening Meridian Connect, going to Settings, then Protocol, and switching to TCP fallback. This change helps bypass the UDP block and stabilize your VPN connection.",
+  "sources": [
+   "IT-03 Frequently asked questions > I get \"Connection timed out\" from home.",
+   "IT-03 Common errors",
+   "IT-03 Frequently asked questions > My VPN keeps disconnecting every few minutes. How do I fix it?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4625,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "vpn cant connet from home wifi keeps timing out",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your VPN connection times out from home Wi-Fi, it may be because your home router blocks UDP port 51820. To fix this, open Meridian Connect, go to Settings, then Protocol, and switch to TCP fallback. This change should help your VPN connect successfully.",
+  "sources": [
+   "IT-03 Frequently asked questions > I get \"Connection timed out\" from home.",
+   "IT-03 Common errors"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3773,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "which tunnel endpoint should I choose if I just want the closest one",
+  "answerable": true,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -8.89, similarity 0.36)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1456,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "Meridian Connect Desktop 4.2 minimum version",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The minimum version of Meridian Connect Desktop supported is 4.2. This applies to Windows 10 and 11 (64-bit), macOS 13 and later (Intel and Apple silicon), and Ubuntu 22.04 and later.",
+  "sources": [
+   "IT-03 Supported clients and requirements",
+   "IT-03 Frequently asked questions > Which operating systems are supported?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4071,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long until unused application licences are taken back",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Unused application licences are taken back after 90 days of inactivity.",
+  "sources": [
+   "IT-04 Licence rules"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 2868,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I need Figma for a client pitch but it is not in the software store, who do I ask and what do I tell them",
+  "answerable": true,
+  "resolution": "ticket",
+  "verdict": "escalate",
+  "reason": "weak match (rerank -7.06, similarity 0.41)",
+  "text": "",
+  "sources": [],
+  "model": "",
+  "ms": 1593,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "can I be the admin on my own machine",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You cannot be a permanent admin on your own laptop. Standard employees do not get local administrator rights to keep laptops secure. However, you can request Just-In-Time (JIT) elevation through the helpdesk portal, which your manager must approve. This grants you admin rights for 4 hours. Developers who need regular admin access can apply for an engineering exception, reviewed every 6 months. Permanent admin rights are only given to IT team members.",
+  "sources": [
+   "IT-05 Frequently asked questions > Can I get administrator rights on my laptop?",
+   "IT-05 Local administrator rights on your laptop"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6292,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "i moved to a diffrent team will i keep my old access",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "When you move to a different team, your old team's access is removed on the transfer date. Your new team's access will be requested by your new manager, so you will not keep your old access automatically.",
+  "sources": [
+   "IT-05 Leavers and role changes"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3884,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how can my client get internet while visiting the office",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your client can get internet access while visiting the office by having you create a guest Wi-Fi pass for them. You need to sign in at https://guest.meridian.example.com with your Meridian ID, click Create guest pass, and enter your client's name and email. They will receive a username and password valid for 1 day by default, which you can extend up to 5 days if needed. This guest Wi-Fi provides internet access only and does not allow access to internal systems.",
+  "sources": [
+   "IT-06 Giving a visitor guest Wi-Fi access",
+   "IT-06 Frequently asked questions > How do I get guest Wi-Fi access for a visitor?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 9225,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "Meridian-Guest network",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The Meridian-Guest network is intended for visitors, vendors, interview candidates, and personal devices like phones and tablets. It provides internet access only and does not allow access to internal company systems. To connect personal devices, you log in with your Meridian ID at the guest portal. Visitors get guest passes created by their host via https://guest.meridian.example.com, valid for 1 day by default and extendable up to 5 days. Streaming and file-sharing sites are throttled on this network.",
+  "sources": [
+   "IT-06 Employees' own personal devices",
+   "IT-06 Office networks",
+   "IT-06 Frequently asked questions > Can I connect my personal phone to the corporate Wi-Fi?",
+   "IT-06 Giving a visitor guest Wi-Fi access"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7371,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "can I read work mail on my iPhone's built-in mail app",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot read your work mail on your iPhone's built-in Mail app. Meridian only supports using the Microsoft Outlook mobile app on iPhone because it can enforce company security controls.",
+  "sources": [
+   "IT-07 Frequently asked questions > Can I use the built-in Mail app on my iPhone?",
+   "IT-07 Overview"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4504,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "if I quit will they wipe my holiday photos from my phone",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you quit, IT will only wipe the work data on your phone, such as emails and calendar inside the Outlook app. Your personal photos, including holiday photos, will not be touched or deleted.",
+  "sources": [
+   "IT-07 What the device management profile does",
+   "IT-07 Frequently asked questions > Can Meridian see my personal photos or messages?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4813,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how much online storage do I get for my own working files",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get 1 TB of online storage for your personal work files on OneDrive. This storage is backed up and includes a 30-day recycle bin for deleted files.",
+  "sources": [
+   "IT-08 Where to store files",
+   "IT-08 Frequently asked questions > How much OneDrive storage do I get?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4404,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "the S: drive is mising from my laptop",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If the S: drive is missing from your laptop, first connect to the office network or Meridian Connect VPN. Then, on Windows, open File Explorer, go to This PC, select Map network drive, choose S:, and enter \\\\files.meridian.example.com\\shared. On a Mac, use Go, Connect to Server, and enter smb://files.meridian.example.com/shared to map the drive.",
+  "sources": [
+   "IT-08 Mapping the S: drive",
+   "IT-08 Frequently asked questions > The S: drive is missing. How do I map it?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5324,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how do I collect a print job on any floor",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To collect a print job on any floor, simply walk to any multifunction printer, tap your employee badge, and select your print job to release it. This is part of Meridian's follow-me printing system, allowing you to send a job once and pick it up at any printer on any floor.",
+  "sources": [
+   "IT-09 Overview",
+   "IT-09 Setting up printing on your laptop"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4402,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "scan to emial from the printer",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To scan to email from the printer, tap your badge at the printer, choose the option Scan to Email, and the scanned document will arrive in your Meridian inbox as a PDF.",
+  "sources": [
+   "IT-09 Scanning",
+   "IT-09 Frequently asked questions > How do I scan a document to email?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4215,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "someone sent a fake invoice link, how do I flag it",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To flag a fake invoice link sent by email, do not click any links or open attachments. In Outlook, click the Report Phish button on the ribbon (or on mobile, tap the three dots and choose Report). This sends the message to IT Security for analysis and removes it from your inbox. Alternatively, you can forward the email as an attachment to security@meridian.example.com.",
+  "sources": [
+   "IT-10 Reporting a suspected phishing email",
+   "IT-10 Frequently asked questions > How do I report a phishing email?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5513,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I just typed my password into a weird website, am I in trouble and what should I do right now",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you typed your password into a suspicious website, act immediately. Disconnect from the network by turning off Wi-Fi or unplugging the cable. Then call the IT Service Desk on extension 2020 and press 1 for security incidents; this line is staffed 24x7. Next, reset your password from another device at https://passwords.meridian.example.com. IT Security will review your sign-in activity and may isolate your laptop if needed. Reporting quickly is important and will not be penalised.",
+  "sources": [
+   "IT-10 If you clicked a link or entered your password"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6145,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "report within 24 hours laptop stolen",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your laptop is stolen, you must report it within 24 hours by calling extension 2020 and pressing 1 (available 24x7), or by emailing security@meridian.example.com. IT will then remotely lock and wipe the laptop. You should also file a police complaint and send a copy to IT Asset Management.",
+  "sources": [
+   "IT-11 Lost or stolen laptop",
+   "IT-11 Frequently asked questions > What should I do if my laptop is stolen?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4710,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how often is my work computer replaced with a new one",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your work computer is replaced every 4 years. IT will contact you 60 days before your refresh date to arrange the replacement.",
+  "sources": [
+   "IT-11 Frequently asked questions > How often are laptops replaced?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3173,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "target resolution for a Critical ticket",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The target resolution time for a Critical ticket is 4 hours. This means the IT Service Desk aims to resolve critical issues, such as company-wide outages or confirmed security breaches, within 4 hours of the ticket being raised.",
+  "sources": [
+   "IT-12 Frequently asked questions > What are the ticket priorities and response times?",
+   "IT-12 Ticket priorities"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3766,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what do the different states of my support request mean",
+  "answerable": true,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the sources do not state: the meaning of all possible ticket statuses",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 5874,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "how many days of paid time off do I get each year",
+  "answerable": true,
+  "resolution": "ticket",
+  "verdict": "check",
+  "reason": "the sources do not state: the exact number of casual leave days per year",
+  "text": "",
+  "sources": [],
+  "model": "gpt-4.1-mini",
+  "ms": 4885,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": null
+ },
+ {
+  "query": "how many consecutve casual leaves can i take together",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can take at most 3 consecutive casual leave days together. This is the maximum allowed at a time.",
+  "sources": [
+   "HR-01 Frequently asked questions > How many casual leaves do I get and can I carry them forward?",
+   "HR-01 Casual leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3394,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "26 weeks maternity",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The maternity leave policy provides 26 weeks of leave for the first two children. Up to 8 weeks of this leave can be taken before the expected delivery date. For the third child onward, maternity leave is 12 weeks.",
+  "sources": [
+   "HR-01 Frequently asked questions > What is the maternity leave policy?",
+   "HR-01 Parental leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4711,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "do I need a doctor's note if I am ill for a few days",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You need a doctor's note (medical certificate) only if you are absent for more than 2 consecutive days due to illness. You must submit the certificate within 3 working days of returning to work.",
+  "sources": [
+   "HR-01 Frequently asked questions > Do I need a medical certificate for sick leave?",
+   "HR-01 Sick leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4406,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "can I take my vacation leave during probation",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You cannot take vacation leave (earned leave) during your probation period. Although earned leave accrues from your joining date, it can only be taken after you are confirmed. However, casual and sick leave are available to you from day one of joining.",
+  "sources": [
+   "HR-01 Frequently asked questions > Can I take earned leave during probation?",
+   "ONB-05 Frequently asked questions > Can I take leave during probation?",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4587,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "my father passed away yesterday, how many days off am I allowed to take",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You are allowed to take 5 working days of bereavement leave due to the death of your father.",
+  "sources": [
+   "HR-01 Frequently asked questions > Who qualifies for bereavement leave?",
+   "HR-01 Other leave"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4932,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I worked on a Saturday, what do I get in return",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you worked on a Saturday, you earn compensatory off. You get a half day off if you worked at least 4 hours of approved work, and a full day off if you worked at least 8 hours.",
+  "sources": [
+   "HR-02 Frequently asked questions > How much comp off do I earn for working on a Saturday?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3556,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "comp off expires after 60 days",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Yes, your compensatory off expires if not used within 60 days from the date it is earned. After 60 days, it cannot be carried forward, accumulated, or encashed. Make sure to use your comp off within this period to avoid losing it.",
+  "sources": [
+   "HR-02 Validity",
+   "HR-02 Frequently asked questions > How long is my compensatory off valid?",
+   "HR-13 Compensatory off and overtime > What happens if I don't use my compensatory off within 60 days?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4694,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how many days must I physically be at the office each week",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You must be physically in the office at least 3 days each week. The standard model is 3 days in the office and 2 days working from home, but you can agree a different pattern with your manager as long as you are in the office at least 3 days weekly.",
+  "sources": [
+   "HR-03 The standard model"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3957,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "wich days are the anchor days for coming to office",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The anchor days for coming to the office are Tuesday, Wednesday, and Thursday. These are the default in-office days when teams are expected to be on-site for meetings and collaboration.",
+  "sources": [
+   "HR-03 The standard model"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3506,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I want to work from my hometown for a couple of weeks, is that allowed and for how long",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can work from your hometown if it is another city in India, for up to 10 working days a year with your manager's approval. This arrangement does not change your tax or legal status.",
+  "sources": [
+   "HR-03 Working from another city or abroad"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3129,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what hours do I have to be reachable when working remotely",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "When working remotely, you must be reachable and available on chat during the core hours of 10:30 to 16:30 IST.",
+  "sources": [
+   "HR-03 Expectations when working from home",
+   "HR-03 Frequently asked questions > What hours must I be available when working from home?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3686,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "Rs 500 receipt",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You need to provide a receipt for any expense above Rs 500. For expenses of Rs 500 or less, a short written note is sufficient instead of a receipt.",
+  "sources": [
+   "HR-04 Frequently asked questions > Do I need a receipt?",
+   "HR-04 How to submit a reimbursement"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3687,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long do I have to file my out-of-pocket claim",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You have 30 days from the date of the expense to file your out-of-pocket claim. If your claim is older than 30 days, you will need an exception approved by the VP of Finance. For travel claims, the deadline is 7 days after returning from the trip.",
+  "sources": [
+   "HR-04 Deadlines",
+   "HR-04 Frequently asked questions > What is the deadline to submit a claim?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4095,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "can I get money up front for a business trip",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Yes, you can get an advance for a business trip if it is approved and lasts 3 days or more. You need to settle the advance within 7 days of returning from the trip.",
+  "sources": [
+   "HR-04 Frequently asked questions > Can I get an advance for a business trip?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3224,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "who do I speak to if a colleague keeps making unwelcome advances",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If a colleague keeps making unwelcome advances, which counts as sexual harassment, you should report it by writing to the Internal Committee at ic@meridian.example.com or hr@meridian.example.com, or speak to any member of the Internal Committee (IC) in person. You can also go directly to the IC without informing your manager.",
+  "sources": [
+   "HR-06 What counts as harassment",
+   "HR-06 Frequently asked questions > How do I report harassment?",
+   "HR-06 How to report"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5378,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how quickly does the IC aknowledge a complaint",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The Internal Committee (IC) acknowledges your complaint within 3 working days after you submit it.",
+  "sources": [
+   "HR-06 What happens next",
+   "HR-06 Frequently asked questions > How long does the inquiry take?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3378,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "a client sent me a hamper at Diwali, can I keep it",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you receive a hamper from a client at Diwali, which is a cultural occasion, you should accept it on behalf of Meridian and report it to HR at hr@meridian.example.com within 5 working days. You must not keep the hamper without informing HR. They will advise whether you can keep it, share it with the team, donate it, or return it.",
+  "sources": [
+   "HR-13 Gifts and hospitality > If I receive a gift that I can't decline due to cultural reasons, can I keep it without telling anyone?",
+   "HR-07 If you cannot decline a gift",
+   "HR-07 Frequently asked questions > What if I receive a gift I cannot decline for cultural reasons?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6489,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I want to report fraud without giving my name",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can report fraud anonymously at Meridian by using the anonymous web form at https://ethics.meridian.example.com. You do not need to sign in or give your name, and you will receive a reference number for your report. Fraud is one of the concerns you can report through this channel.",
+  "sources": [
+   "HR-08 How to report",
+   "HR-08 Frequently asked questions > How do I report a concern anonymously?",
+   "HR-08 What you can report"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4877,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what is the scale used to rate my yearly performance",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The yearly performance is rated on a scale from 1 to 5. The ratings mean: 5 is Exceptional, consistently exceeds expectations; 4 is Exceeds expectations; 3 is Meets expectations; 2 is Partially meets expectations; and 1 is Does not meet expectations.",
+  "sources": [
+   "HR-10 Frequently asked questions > What is the rating scale?",
+   "HR-10 Rating scale"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5369,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "60-day PIP",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "A 60-day Performance Improvement Plan (PIP) is for employees rated 1, or rated 2 for two consecutive cycles. It includes clear goals and fortnightly check-ins to support improvement. If expectations are not met after 60 days, the PIP may be extended, or lead to a role change or exit.",
+  "sources": [
+   "HR-10 Performance improvement plan (PIP)",
+   "HR-10 Frequently asked questions > What is a PIP?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4462,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I think my rating is unfair, what can I do about it and by when do I have to act",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you think your rating is unfair, you should write to your HR business partner within 10 working days of receiving your rating to request a review. The review will be conducted by your department head and People Operations, and their decision will be final.",
+  "sources": [
+   "HR-10 Frequently asked questions > What if I disagree with my rating?",
+   "HR-10 Disagreeing with your rating"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4833,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "can I pay a small bribe to get a licence approved faster",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "No, you cannot pay a small bribe or facilitation payment to get a licence approved faster. Such payments, even if small and intended to speed up routine actions, are strictly prohibited by Meridian's Anti-Bribery and Anti-Corruption Policy.",
+  "sources": [
+   "HR-09 Frequently asked questions > Are facilitation payments allowed?",
+   "HR-09 What is prohibited"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4006,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how many public holidays do we get in a year",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You get 12 fixed public holidays plus 2 floating holidays each year, making a total of 14 public holidays. The floating holidays can be chosen from a published list of regional and religious festivals by 31 January and cannot be carried over.",
+  "sources": [
+   "HR-12 Frequently asked questions > How many public holidays are there?",
+   "HR-12 Public holidays 2026",
+   "HR-01 Annual entitlement"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3755,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "26 January holiday",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "26 January is a fixed public holiday at Meridian Technologies for Republic Day in 2026.",
+  "sources": [
+   "HR-12 Public holidays 2026"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3070,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long is the standard working day",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The standard working day is 9 hours long, including a 1-hour break. The workday runs Monday to Friday with a flexible start time between 9:00 and 10:30, and core hours from 10:30 to 16:30 IST.",
+  "sources": [
+   "HR-12 Working hours",
+   "HR-12 Frequently asked questions > What are the working hours?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4313,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what should I bring with me on my first morning",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "On your first morning, you should bring originals and one set of copies of the following documents: government photo ID, address proof, PAN card, educational and previous-employment certificates, relieving letter from your last employer, 4 passport-size photos, and a cancelled cheque or bank passbook page.",
+  "sources": [
+   "ONB-01 Frequently asked questions > What documents should I bring?",
+   "ONB-01 Before day one"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4647,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "when does my laptop reach me if I am joining remotely",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you are joining remotely, your laptop will be couriered to you so that it reaches you 2 working days before your start date. You will also receive a tracking link by email from IT.",
+  "sources": [
+   "ONB-01 Frequently asked questions > What if I am joining remotely?",
+   "ONB-02 When do I get my laptop?",
+   "ONB-02 Frequently asked questions > When do I get my laptop?",
+   "ONB-01 Remote joiners"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4044,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "which laptop will a software engineer be given",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "A software engineer, classified under Engineering roles, will be given a MacBook Pro 14-inch with 32 GB RAM.",
+  "sources": [
+   "ONB-02 Frequently asked questions > What laptop will I get?",
+   "ONB-02 What you receive"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3650,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "Rs 5 lakh cover",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Meridian provides a health insurance cover of Rs 5 lakh per family, which includes you, your spouse, and up to 2 dependent children. This Group Mediclaim is fully paid by Meridian and includes pre- and post-hospitalisation cover, maternity cover up to Rs 75,000, and a day-one pre-existing illness cover.",
+  "sources": [
+   "ONB-03 Frequently asked questions > How much is the health insurance cover?",
+   "ONB-03 What Meridian provides"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5565,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "we just had a baby, how soon do I need to add her to my health cover",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You need to add your newborn to your health cover within 30 days of birth by submitting the birth certificate in Meridian People.",
+  "sources": [
+   "ONB-03 Frequently asked questions > Can I add my newborn to the policy?",
+   "ONB-03 Adding family members later"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3920,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long does the new joiner's mentor stay with them",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The new joiner's mentor, called a buddy, stays with them for 90 days, which is the duration of the New Joiner Buddy Programme. This period covers the first three months of their employment.",
+  "sources": [
+   "ONB-04 Frequently asked questions > Who is my buddy and how long does the programme last?",
+   "ONB-04 Overview"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3561,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long is the trial period before I am made permanent",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The trial period, or probation period, is 6 months from your date of joining. You are not made permanent automatically after this time; you remain on probation until you receive a written confirmation letter.",
+  "sources": [
+   "ONB-05 Frequently asked questions > How long is the probation period?",
+   "ONB-05 Frequently asked questions > Am I automatically confirmed after 6 months?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3680,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "notice period 15 days",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "During your probation period, the notice period is 15 days by either side. After you are confirmed, the notice period changes to 60 days by either side.",
+  "sources": [
+   "ONB-05 Frequently asked questions > What is the notice period during probation?",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7782,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "on what day of the month does the money reach my bank",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Your salary is credited to your bank account on the last working day of every month. If the last day falls on a weekend or bank holiday, the salary is credited on the previous working day.",
+  "sources": [
+   "PAY-01 When is salary paid?",
+   "PAY-01 Frequently asked questions > When is payday?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4431,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "when do payslips get publised on the portal",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Payslips are published on the Meridian People portal on the 2nd working day of the next month. You will also receive an email alert when they are available.",
+  "sources": [
+   "PAY-01 Frequently asked questions > When do I get my payslip?",
+   "PAY-01 Payslips",
+   "PAY-01 Payroll calendar"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4064,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "Rs 200 professional tax",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The professional tax deduction from your monthly salary is Rs 200 per month if you are in Karnataka, with a higher deduction of Rs 300 in February.",
+  "sources": [
+   "PAY-02 Deductions from your monthly pay"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3281,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what share of my CTC is the basic part",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The basic salary is 40 percent of your fixed CTC. This means if you know your fixed CTC, 40 percent of that amount is allocated as your basic salary.",
+  "sources": [
+   "PAY-02 Frequently asked questions > What percentage of CTC is basic salary?",
+   "PAY-02 Components"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4197,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what is form 12B used for",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Form 12B is used by new joiners to submit details of their previous employer's income in the same financial year. This helps ensure that the correct tax is calculated on the combined income from both employers.",
+  "sources": [
+   "PAY-03 Previous employer income",
+   "PAY-03 Frequently asked questions > I joined mid-year. How do I handle my previous employer's income?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4712,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "Form 16 15 June",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You will receive your Form 16, the annual TDS certificate, by 15 June each year in Meridian People. You can access it there once it is issued.",
+  "sources": [
+   "PAY-03 Frequently asked questions > When do I get my Form 16?",
+   "PAY-03 Forms issued by Meridian"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3610,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "how long do I have to cash in my vested shares after I resign",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "After you resign, you have 90 days from your last working day to exercise your vested stock options. Unvested options lapse immediately on your last working day.",
+  "sources": [
+   "PAY-04 Frequently asked questions > What happens to my options if I resign?",
+   "PAY-04 If you leave Meridian"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 3897,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "vesting scedule cliff for esop",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The ESOP vesting schedule includes a 1-year cliff, meaning no options vest in the first 12 months. At 12 months, 25% of the total grant vests all at once. After that, the remaining 75% vests monthly in equal installments over the next 36 months, completing the 4-year vesting period.",
+  "sources": [
+   "PAY-04 Frequently asked questions > How does ESOP vesting work?",
+   "PAY-04 Frequently asked questions > What is the cliff?",
+   "PAY-04 Vesting schedule"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6726,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I want to switch my salary account, by when must I tell you",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To switch your salary account, update your bank details in Meridian People under Profile, Bank, and upload a cancelled cheque or bank statement. Make sure to do this before the 15th of the month for the change to apply to that month's salary. Changes made after the 15th will apply from the next month.",
+  "sources": [
+   "PAY-05 Frequently asked questions > How do I change my bank account for salary?",
+   "PAY-05 Changing your bank account"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4812,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "1/30 of monthly gross",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "A loss-of-pay day is calculated as 1/30 of your monthly gross salary, which includes your basic pay, HRA, and allowances. This means for each day of absence beyond your leave balance, your pay is reduced by one-thirtieth of your total monthly gross salary.",
+  "sources": [
+   "PAY-05 Loss of pay explained",
+   "PAY-05 Frequently asked questions > How is a loss-of-pay day calculated?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4193,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "password reset self-service portal",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To reset your password using the Self-Service Password Portal, go to https://passwords.meridian.example.com and click Forgot Password. Enter your employee ID, verify your identity with a one-time code sent to your registered mobile or email, and approve the MFA prompt if you have your authenticator. Then choose a new password that meets the rules. Your new password will work within two minutes across all Meridian ID applications. Remember to lock your laptop screen and sign in again while connected to the office network or VPN to update cached credentials.",
+  "sources": [
+   "IT-01 Self-service password reset"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5789,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "VPN installation Windows Software Center",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "To install the Meridian Connect VPN on Windows, open Software Center from the Start menu, search for Meridian Connect, and click Install. You do not need administrator rights. After installation finishes, click Open. If Windows asks to allow a network adapter, click Yes.",
+  "sources": [
+   "IT-03 Installing on Windows",
+   "IT-03 Frequently asked questions > How do I install Meridian Connect on Windows?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6088,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "casual leave maximum consecutive days",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You can take a maximum of 3 consecutive days of casual leave at a time.",
+  "sources": [
+   "HR-01 Casual leave",
+   "HR-01 Frequently asked questions > How many casual leaves do I get and can I carry them forward?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 9289,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "expense reimbursement deadline",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "You must submit expense reimbursement claims within 30 days of the expense date. For travel claims, you need to submit them within 7 days of returning from the trip. Claims older than 30 days require an exception approved by the VP of Finance.",
+  "sources": [
+   "HR-04 Deadlines",
+   "HR-04 Frequently asked questions > What is the deadline to submit a claim?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6896,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "probation notice period",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "answer",
+  "reason": "confirmed by quotes from the sources",
+  "text": "The notice period during probation is 15 days by either side. After confirmation, the notice period becomes 60 days by either side.",
+  "sources": [
+   "ONB-05 Frequently asked questions > What is the notice period during probation?",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5513,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "payslip availability",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Payslips are available on the 2nd working day of each month in Meridian People under Payroll, Payslips. You will also receive an email alert when your payslip is published. You can access your payslip starting from that day.",
+  "sources": [
+   "PAY-01 Payslips",
+   "PAY-01 Frequently asked questions > When do I get my payslip?",
+   "PAY-01 Payroll calendar"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6485,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "I lost my laptop on the train, what do I do",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you lost your laptop on the train, you should report it within 24 hours by calling extension 2020 and pressing 1, or by emailing security@meridian.example.com. IT will remotely lock and wipe the laptop to protect your data. You must also file a police complaint and share a copy with IT Asset Management.",
+  "sources": [
+   "IT-11 Frequently asked questions > What should I do if my laptop is stolen?",
+   "IT-11 Lost or stolen laptop"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 7456,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "VPN says authentication failed after my password expired",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If your VPN says authentication failed because your password expired, reset your password at https://passwords.meridian.example.com using the Self-Service Password Portal. Click Forgot Password, enter your employee ID, verify your identity with the one-time code, approve the MFA prompt, and choose a new password. The new password works within two minutes. Then lock your laptop screen and sign in again while connected to the office network or VPN to update cached credentials. After that, reconnect to the VPN. If you cannot reset the password yourself, call extension 2020 for help.",
+  "sources": [
+   "IT-03 Frequently asked questions > The VPN says authentication failed but my password works elsewhere. What should I check?",
+   "IT-03 Common errors",
+   "IT-01 Frequently asked questions > My password expired while I was travelling and I cannot get on the VPN. What do I do?",
+   "IT-01 Self-service password reset"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 13912,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "comp off approval when I am a manager myself",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "If you are a manager, your comp off approval is done by the CEO. Managers and leadership roles require CEO approval for comp off, while other employees get approval from their reporting manager.",
+  "sources": [
+   "HR-02 Frequently asked questions > Who approves comp off for managers and leadership?",
+   "HR-02 Approval authority"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 6773,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "working from abroad for a month",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "Working from abroad for a month is not permitted at Meridian Technologies due to tax and legal implications for both the company and the employee.",
+  "sources": [
+   "HR-03 Working from another city or abroad",
+   "HR-03 Frequently asked questions > Am I allowed to work from another country?"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 4915,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "what happens to my stock options when I leave",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "When you leave Meridian, any unvested stock options lapse on your last working day. You have 90 days from your last working day to exercise any vested stock options. After 90 days, any unexercised vested options will also lapse.",
+  "sources": [
+   "PAY-04 Frequently asked questions > What happens to my options if I resign?",
+   "PAY-04 If you leave Meridian"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5942,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ },
+ {
+  "query": "notice period after I am confirmed",
+  "answerable": true,
+  "resolution": "answer",
+  "verdict": "check",
+  "reason": "confirmed by quotes from the sources",
+  "text": "After you are confirmed, the notice period is 60 days by either side. This means both you and the company must give 60 days' notice to end the employment after confirmation.",
+  "sources": [
+   "ONB-05 Frequently asked questions > What is the notice period during probation?",
+   "ONB-05 What changes during probation"
+  ],
+  "model": "gpt-4.1-mini",
+  "ms": 5640,
+  "unavailable": false,
+  "problems": null,
+  "cited_relevant": true
+ }
+]

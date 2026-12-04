@@ -1,0 +1,28 @@
+{
+  "variables": {
+    "light": {
+      "--background": "0 0% 100%",
+      "--foreground": "20 14% 12%",
+      "--card": "24 100% 97%",
+      "--card-foreground": "20 14% 12%",
+      "--popover": "0 0% 100%",
+      "--popover-foreground": "20 14% 12%",
+      "--primary": "17 88% 45%",
+      "--primary-foreground": "0 0% 100%",
+      "--secondary": "24 100% 95%",
+      "--secondary-foreground": "17 80% 25%",
+      "--muted": "24 60% 96%",
+      "--muted-foreground": "20 8% 40%",
+      "--accent": "24 100% 93%",
+      "--accent-foreground": "17 80% 25%",
+      "--border": "24 60% 87%",
+      "--input": "24 60% 80%",
+      "--ring": "17 88% 45%"
+    },
+    "dark": {
+      "--primary": "19 95% 55%",
+      "--primary-foreground": "20 30% 8%",
+      "--ring": "19 95% 55%"
+    }
+  }
+}

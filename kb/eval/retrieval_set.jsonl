@@ -1,0 +1,83 @@
+{"id": "R001", "query": "my sign-in credential has gone stale, where do I pick a new one", "style": "paraphrase", "doc": "IT-01", "contains": "passwords.meridian.example.com", "author": "rahil"}
+{"id": "R002", "query": "how long is my accuont locked after too many wrong pasword tries", "style": "typo", "doc": "IT-01", "contains": "15 minutes", "author": "rahil"}
+{"id": "R003", "query": "180-day expiry, what do I need to do about it", "style": "exact", "doc": "IT-01", "contains": "180 days", "author": "rahil"}
+{"id": "R004", "query": "got a new handset, how do I move my second-factor codes over", "style": "paraphrase", "doc": "IT-02", "contains": "remove the old device", "author": "rahil"}
+{"id": "R005", "query": "hey so my phone fell in water last night and I can't approve logins on my laptop anymore, what do I do", "style": "conversational", "doc": "IT-02", "contains": "identity verification", "author": "rahil"}
+{"id": "R006", "query": "UDP port 51820", "style": "exact", "doc": "IT-03", "contains": "51820", "author": "rahil"}
+{"id": "R007", "query": "vpn cant connet from home wifi keeps timing out", "style": "typo", "doc": "IT-03", "contains": "TCP fallback", "author": "rahil"}
+{"id": "R008", "query": "which tunnel endpoint should I choose if I just want the closest one", "style": "paraphrase", "doc": "IT-03", "contains": "nearest", "author": "rahil"}
+{"id": "R009", "query": "Meridian Connect Desktop 4.2 minimum version", "style": "exact", "doc": "IT-03", "contains": "4.2", "author": "rahil"}
+{"id": "R010", "query": "how long until unused application licences are taken back", "style": "paraphrase", "doc": "IT-04", "contains": "90 days", "author": "rahil"}
+{"id": "R011", "query": "I need Figma for a client pitch but it is not in the software store, who do I ask and what do I tell them", "style": "conversational", "doc": "IT-04", "contains": "business reason", "author": "rahil"}
+{"id": "R012", "query": "can I be the admin on my own machine", "style": "paraphrase", "doc": "IT-05", "contains": ["local administrator", "administrator rights"], "author": "rahil"}
+{"id": "R013", "query": "i moved to a diffrent team will i keep my old access", "style": "typo", "doc": "IT-05", "contains": "old team's access is removed", "author": "rahil"}
+{"id": "R014", "query": "how can my client get internet while visiting the office", "style": "paraphrase", "doc": "IT-06", "contains": "guest pass", "author": "rahil"}
+{"id": "R015", "query": "Meridian-Guest network", "style": "exact", "doc": "IT-06", "contains": "Meridian-Guest", "author": "rahil"}
+{"id": "R016", "query": "can I read work mail on my iPhone's built-in mail app", "style": "paraphrase", "doc": "IT-07", "contains": ["built-in mail apps are not supported", "Only the Outlook mobile app is supported"], "author": "rahil"}
+{"id": "R017", "query": "if I quit will they wipe my holiday photos from my phone", "style": "conversational", "doc": "IT-07", "contains": "work data only", "author": "rahil"}
+{"id": "R018", "query": "how much online storage do I get for my own working files", "style": "paraphrase", "doc": "IT-08", "contains": "1 TB", "author": "rahil"}
+{"id": "R019", "query": "the S: drive is mising from my laptop", "style": "typo", "doc": "IT-08", "contains": "This PC", "author": "rahil"}
+{"id": "R020", "query": "how do I collect a print job on any floor", "style": "paraphrase", "doc": "IT-09", "contains": "badge", "author": "rahil"}
+{"id": "R021", "query": "scan to emial from the printer", "style": "typo", "doc": "IT-09", "contains": "Scan to Email", "author": "rahil"}
+{"id": "R022", "query": "someone sent a fake invoice link, how do I flag it", "style": "paraphrase", "doc": "IT-10", "contains": "Report Phish", "author": "rahil"}
+{"id": "R023", "query": "I just typed my password into a weird website, am I in trouble and what should I do right now", "style": "conversational", "doc": "IT-10", "contains": "Disconnect from the network", "author": "rahil"}
+{"id": "R024", "query": "report within 24 hours laptop stolen", "style": "exact", "doc": "IT-11", "contains": "24 hours", "author": "rahil"}
+{"id": "R025", "query": "how often is my work computer replaced with a new one", "style": "paraphrase", "doc": "IT-11", "contains": "4 years", "author": "rahil"}
+{"id": "R026", "query": "target resolution for a Critical ticket", "style": "exact", "doc": "IT-12", "contains": "Critical", "author": "rahil"}
+{"id": "R027", "query": "what do the different states of my support request mean", "style": "paraphrase", "doc": "IT-12", "contains": "In Progress", "author": "rahil"}
+{"id": "R028", "query": "how many days of paid time off do I get each year", "style": "paraphrase", "doc": "HR-01", "contains": "Days per year", "author": "rahil"}
+{"id": "R029", "query": "how many consecutve casual leaves can i take together", "style": "typo", "doc": "HR-01", "contains": "3 consecutive days", "author": "rahil"}
+{"id": "R030", "query": "26 weeks maternity", "style": "exact", "doc": "HR-01", "contains": "26 weeks", "author": "rahil"}
+{"id": "R031", "query": "do I need a doctor's note if I am ill for a few days", "style": "paraphrase", "doc": "HR-01", "contains": "medical certificate", "author": "rahil"}
+{"id": "R032", "query": "can I take my vacation leave during probation", "style": "paraphrase", "doc": ["HR-01", "ONB-05"], "contains": ["only after confirmation"], "author": "rahil"}
+{"id": "R033", "query": "my father passed away yesterday, how many days off am I allowed to take", "style": "conversational", "doc": "HR-01", "contains": "Bereavement", "author": "rahil"}
+{"id": "R034", "query": "I worked on a Saturday, what do I get in return", "style": "paraphrase", "doc": "HR-02", "contains": ["at least 4 hours"], "author": "rahil"}
+{"id": "R035", "query": "comp off expires after 60 days", "style": "exact", "doc": "HR-02", "contains": "60 days", "author": "rahil"}
+{"id": "R036", "query": "how many days must I physically be at the office each week", "style": "paraphrase", "doc": "HR-03", "contains": "3 days in the office", "author": "rahil"}
+{"id": "R037", "query": "wich days are the anchor days for coming to office", "style": "typo", "doc": "HR-03", "contains": "Anchor days", "author": "rahil"}
+{"id": "R038", "query": "I want to work from my hometown for a couple of weeks, is that allowed and for how long", "style": "conversational", "doc": "HR-03", "contains": "10 working days", "author": "rahil"}
+{"id": "R039", "query": "what hours do I have to be reachable when working remotely", "style": "paraphrase", "doc": "HR-03", "contains": "10:30 to 16:30", "author": "rahil"}
+{"id": "R040", "query": "Rs 500 receipt", "style": "exact", "doc": "HR-04", "contains": "Rs 500", "author": "rahil"}
+{"id": "R041", "query": "how long do I have to file my out-of-pocket claim", "style": "paraphrase", "doc": "HR-04", "contains": "30 days", "author": "rahil"}
+{"id": "R042", "query": "can I get money up front for a business trip", "style": "paraphrase", "doc": "HR-04", "contains": ["Travel advances", "approved trips of 3 days or more"], "author": "rahil"}
+{"id": "R043", "query": "who do I speak to if a colleague keeps making unwelcome advances", "style": "paraphrase", "doc": "HR-06", "contains": "Internal Committee", "author": "rahil"}
+{"id": "R044", "query": "how quickly does the IC aknowledge a complaint", "style": "typo", "doc": "HR-06", "contains": "3 working days", "author": "rahil"}
+{"id": "R045", "query": "a client sent me a hamper at Diwali, can I keep it", "style": "paraphrase", "doc": "HR-07", "contains": ["accept it on behalf of Meridian", "Accept it for Meridian"], "author": "rahil"}
+{"id": "R046", "query": "I want to report fraud without giving my name", "style": "paraphrase", "doc": "HR-08", "contains": "ethics.meridian.example.com", "author": "rahil"}
+{"id": "R047", "query": "what is the scale used to rate my yearly performance", "style": "paraphrase", "doc": "HR-10", "contains": "Exceptional", "author": "rahil"}
+{"id": "R048", "query": "60-day PIP", "style": "exact", "doc": "HR-10", "contains": "60-day PIP", "author": "rahil"}
+{"id": "R049", "query": "I think my rating is unfair, what can I do about it and by when do I have to act", "style": "conversational", "doc": "HR-10", "contains": "10 working days", "author": "rahil"}
+{"id": "R050", "query": "can I pay a small bribe to get a licence approved faster", "style": "paraphrase", "doc": "HR-09", "contains": ["zero tolerance", "Small payments to speed up"], "author": "rahil"}
+{"id": "R051", "query": "how many public holidays do we get in a year", "style": "paraphrase", "doc": "HR-12", "contains": "12 fixed holidays", "author": "rahil"}
+{"id": "R052", "query": "26 January holiday", "style": "exact", "doc": "HR-12", "contains": "26 January", "author": "rahil"}
+{"id": "R053", "query": "how long is the standard working day", "style": "paraphrase", "doc": "HR-12", "contains": "9 hours a day", "author": "rahil"}
+{"id": "R054", "query": "what should I bring with me on my first morning", "style": "paraphrase", "doc": "ONB-01", "contains": ["Documents to bring", "documents should I bring"], "author": "rahil"}
+{"id": "R055", "query": "when does my laptop reach me if I am joining remotely", "style": "paraphrase", "doc": "ONB-01", "contains": "2 working days before", "author": "rahil"}
+{"id": "R056", "query": "which laptop will a software engineer be given", "style": "paraphrase", "doc": "ONB-02", "contains": "MacBook Pro", "author": "rahil"}
+{"id": "R057", "query": "Rs 5 lakh cover", "style": "exact", "doc": "ONB-03", "contains": "Rs 5 lakh", "author": "rahil"}
+{"id": "R058", "query": "we just had a baby, how soon do I need to add her to my health cover", "style": "conversational", "doc": "ONB-03", "contains": "30 days of birth", "author": "rahil"}
+{"id": "R059", "query": "how long does the new joiner's mentor stay with them", "style": "paraphrase", "doc": "ONB-04", "contains": ["first three months", "programme lasts 90 days"], "author": "rahil"}
+{"id": "R060", "query": "how long is the trial period before I am made permanent", "style": "paraphrase", "doc": "ONB-05", "contains": ["6-month probation", "6 months from your date of joining"], "author": "rahil"}
+{"id": "R061", "query": "notice period 15 days", "style": "exact", "doc": "ONB-05", "contains": "15 days", "author": "rahil"}
+{"id": "R062", "query": "on what day of the month does the money reach my bank", "style": "paraphrase", "doc": "PAY-01", "contains": ["last working day of every month", "last working day of each month"], "author": "rahil"}
+{"id": "R063", "query": "when do payslips get publised on the portal", "style": "typo", "doc": "PAY-01", "contains": "2nd working day", "author": "rahil"}
+{"id": "R064", "query": "Rs 200 professional tax", "style": "exact", "doc": "PAY-02", "contains": "Rs 200 per month", "author": "rahil"}
+{"id": "R065", "query": "what share of my CTC is the basic part", "style": "paraphrase", "doc": "PAY-02", "contains": "40 percent", "author": "rahil"}
+{"id": "R066", "query": "what is form 12B used for", "style": "paraphrase", "doc": "PAY-03", "contains": "Form 12B", "author": "rahil"}
+{"id": "R067", "query": "Form 16 15 June", "style": "exact", "doc": "PAY-03", "contains": "15 June", "author": "rahil"}
+{"id": "R068", "query": "how long do I have to cash in my vested shares after I resign", "style": "paraphrase", "doc": "PAY-04", "contains": "90 days", "author": "rahil"}
+{"id": "R069", "query": "vesting scedule cliff for esop", "style": "typo", "doc": "PAY-04", "contains": "1-year cliff", "author": "rahil"}
+{"id": "R070", "query": "I want to switch my salary account, by when must I tell you", "style": "paraphrase", "doc": "PAY-05", "contains": "15th", "author": "rahil"}
+{"id": "R071", "query": "1/30 of monthly gross", "style": "exact", "doc": "PAY-05", "contains": "1/30", "author": "rahil"}
+{"id": "R072", "query": "password reset self-service portal", "style": "keyword", "doc": "IT-01", "contains": "Forgot Password", "author": "rahil"}
+{"id": "R073", "query": "VPN installation Windows Software Center", "style": "keyword", "doc": "IT-03", "contains": "Software Center", "author": "rahil"}
+{"id": "R074", "query": "casual leave maximum consecutive days", "style": "keyword", "doc": "HR-01", "contains": "3 consecutive days", "author": "rahil"}
+{"id": "R075", "query": "expense reimbursement deadline", "style": "keyword", "doc": "HR-04", "contains": "30 days", "author": "rahil"}
+{"id": "R076", "query": "probation notice period", "style": "keyword", "doc": "ONB-05", "contains": "15 days", "author": "rahil"}
+{"id": "R077", "query": "payslip availability", "style": "keyword", "doc": "PAY-01", "contains": "2nd working day", "author": "rahil"}
+{"id": "R078", "query": "I lost my laptop on the train, what do I do", "style": "confusable", "doc": "IT-11", "contains": ["24 hours"], "author": "rahil"}
+{"id": "R079", "query": "VPN says authentication failed after my password expired", "style": "confusable", "doc": ["IT-03", "IT-01"], "contains": ["Expired password", "password expired while I was travelling"], "author": "rahil"}
+{"id": "R080", "query": "comp off approval when I am a manager myself", "style": "confusable", "doc": "HR-02", "contains": ["Regular employees", "CEO approves comp off"], "author": "rahil"}
+{"id": "R081", "query": "working from abroad for a month", "style": "confusable", "doc": "HR-03", "contains": "abroad", "author": "rahil"}
+{"id": "R082", "query": "what happens to my stock options when I leave", "style": "confusable", "doc": "PAY-04", "contains": "Unvested options lapse", "author": "rahil"}
+{"id": "R083", "query": "notice period after I am confirmed", "style": "confusable", "doc": "ONB-05", "contains": "60 days", "author": "rahil"}

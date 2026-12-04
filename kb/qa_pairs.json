@@ -1,0 +1,2981 @@
+[
+  {
+    "id": "HR-01-Q01",
+    "question": "How many sick leaves do I get per year?",
+    "answer": "8 days a year. Sick leave cannot be carried forward or encashed. A medical certificate is needed if you are absent for more than 2 consecutive days.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q02",
+    "question": "How many casual leaves do I get and can I carry them forward?",
+    "answer": "12 casual leaves a year. They lapse on 31 December and cannot be carried forward or encashed. You can take at most 3 consecutive days.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q03",
+    "question": "How many earned leaves do I get and can I carry them forward?",
+    "answer": "15 earned leaves a year, accruing at 1.25 days a month. You can carry forward up to a balance of 30 days and encash up to 10 days every March while keeping at least 10 days.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q04",
+    "question": "Can I carry forward unused sick leave and encash it?",
+    "answer": "No. Unused sick leave lapses on 31 December and cannot be carried forward or encashed.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q05",
+    "question": "What is the maternity leave policy?",
+    "answer": "26 weeks for the first two children and 12 weeks from the third child onward. Up to 8 weeks can be taken before the expected delivery date.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q06",
+    "question": "What is the paternity leave policy?",
+    "answer": "2 weeks (10 working days), to be taken within 6 months of the child's birth.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q07",
+    "question": "How do I apply for leave?",
+    "answer": "Log in to Meridian People at https://people.meridian.example.com, go to Leave, Apply, choose the leave type and dates and submit. Your reporting manager approves.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q08",
+    "question": "Can I take earned leave during probation?",
+    "answer": "No. Earned leave can be taken only after confirmation, although it accrues from your joining date. Casual and sick leave are available from day one.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q09",
+    "question": "What happens if I take more leave than I have?",
+    "answer": "The extra days are treated as loss of pay and deducted in the next payroll.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q10",
+    "question": "Can I take half a day of leave, and how far ahead must I apply?",
+    "answer": "Yes, half-day leave is allowed. Apply for casual leave at least 2 working days in advance when possible. For earned leave of 3 days or more, apply at least 7 working days in advance.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q11",
+    "question": "Do I need a medical certificate for sick leave?",
+    "answer": "Only if you are absent for more than 2 consecutive days. Submit the certificate within 3 working days of returning.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q12",
+    "question": "What other types of leave are there besides casual, sick and earned?",
+    "answer": "Maternity leave (26 weeks for the first two children, 12 weeks from the third), paternity leave (2 weeks), adoption leave (12 weeks for a primary adopter of a child under 3 months and 2 weeks for the other parent), bereavement leave (5 working days) and marriage leave (3 working days, once in your tenure).",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q13",
+    "question": "Who qualifies for bereavement leave?",
+    "answer": "You get 5 working days on the death of a parent, spouse, child or sibling.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q14",
+    "question": "Do public holidays and weekends inside my leave count as leave days?",
+    "answer": "No. Public holidays and weekly offs (Saturday and Sunday) that fall inside a period of leave are not deducted from your leave balance.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q15",
+    "question": "I have 20 earned leave days at the end of the year. How much can I carry forward and encash?",
+    "answer": "You can carry forward the full 20 days, because the carry-forward limit is a balance of 30 days. You can also encash up to 10 days in March, as long as your balance after encashment stays at 10 days or more. With 20 days you could encash 10 and keep 10.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q16",
+    "question": "I joined on 1 July. How much casual and sick leave do I get this year?",
+    "answer": "New joiners receive casual and sick leave pro-rata from the date of joining. Joining on 1 July leaves half the leave year, so you get roughly half of each, about 6 casual days and 4 sick days. Earned leave accrues at 1.25 days a month from joining but can be taken only after confirmation.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q17",
+    "question": "What happens to my unused leave when I resign?",
+    "answer": "Remaining earned leave is encashed on basic salary in your full and final settlement. Unused casual and sick leave lapse and are not encashed.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q18",
+    "question": "Can I take paternity leave if I am still on probation?",
+    "answer": "Yes. Paternity leave is available during probation. Take it within 6 months of the child's birth.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-01-Q19",
+    "question": "How much maternity leave can I take before the delivery date?",
+    "answer": "Up to 8 weeks of your maternity leave can be taken before the expected delivery date.",
+    "category": "HR",
+    "topic": "leave",
+    "doc_id": "HR-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-02-Q01",
+    "question": "Who needs to approve my compensatory off request?",
+    "answer": "Your reporting manager approves it, by email before the work, with HR in CC. You then record it in Meridian People.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q02",
+    "question": "How long is my compensatory off valid?",
+    "answer": "60 days from the date you earned it. After that it expires and cannot be carried forward or encashed.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q03",
+    "question": "Can I take comp off before it is approved in the leave system?",
+    "answer": "No. You must apply and get approval in Meridian People. Email approval alone does not record the leave.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q04",
+    "question": "What if I forget to apply in the leave system after email approval?",
+    "answer": "The comp off will not be officially recorded or approved. Apply in Meridian People as soon as possible, while it is still within the 60-day validity.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q05",
+    "question": "Who approves comp off for managers and leadership?",
+    "answer": "The CEO approves comp off for management and leadership roles. For other employees, your reporting manager approves it at their discretion, depending on business needs.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q06",
+    "question": "Is compensatory off automatically granted if I work extra hours?",
+    "answer": "No. It is not automatic. It needs prior approval, and for non-management roles it is at your reporting manager's discretion depending on business needs.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q07",
+    "question": "How much comp off do I earn for working on a Saturday?",
+    "answer": "A half day for at least 4 hours of approved work and a full day for at least 8 hours.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q08",
+    "question": "Do I need approval to work overtime on weekends or public holidays?",
+    "answer": "Yes. Prior approval from your reporting manager is required, otherwise no comp off is earned.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q09",
+    "question": "Is overtime paid in cash?",
+    "answer": "No. Salaried employees receive compensatory off instead of cash overtime.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-02-Q10",
+    "question": "What happens if someone falsifies overtime claims?",
+    "answer": "It is treated as misconduct and leads to disciplinary action.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-02",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q01",
+    "question": "What is the WFH policy?",
+    "answer": "Meridian uses a hybrid model with 3 days in the office and 2 days work from home each week. Tuesday to Thursday are the default office days.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q02",
+    "question": "Can I work from home five days a week?",
+    "answer": "Only with an approved fully remote arrangement from your department head and the VP of People. They are time-limited to 12 months and reviewed annually.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q03",
+    "question": "Can I work from home during my first month?",
+    "answer": "No. New joiners are expected to be in the office all working days for the first 4 weeks.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q04",
+    "question": "Am I allowed to work from another country?",
+    "answer": "No. Working from abroad is not permitted because of tax and legal implications.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q05",
+    "question": "How many days can I work from another city in India?",
+    "answer": "Up to 10 working days a year with your manager's approval.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q06",
+    "question": "What hours must I be available when working from home?",
+    "answer": "Core hours are 10:30 to 16:30 IST.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q07",
+    "question": "How do I get extra WFH days for a personal emergency?",
+    "answer": "Ask your manager. They can approve up to 5 working days in a quarter, and HR handles longer needs.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q08",
+    "question": "What happens if I break the WFH policy?",
+    "answer": "Consequences escalate. The first violation leads to a verbal or written warning, the second to a temporary suspension of your WFH privileges, and the third to permanent revocation, so you must work from the office.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q09",
+    "question": "What counts as a WFH policy violation?",
+    "answer": "Missing meetings without prior notice, being repeatedly unresponsive during working hours, frequent delays or missed deadlines, and unauthorised absences or misuse of WFH privileges.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q10",
+    "question": "How quickly do I have to reply to messages when working remotely?",
+    "answer": "Reply to Teams messages within 10 minutes during working hours. Acknowledge emails within 1 hour and reply within 1 business day.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q11",
+    "question": "Is attending the daily scrum compulsory?",
+    "answer": "Yes. Daily scrum meetings are compulsory. If you cannot attend, tell the project manager in advance.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q12",
+    "question": "What do the Teams statuses mean?",
+    "answer": "Available when you are working, Be Right Back for breaks of 10 to 15 minutes, Away with a status message at lunch, and Offline with a status message when you log out for the day.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q13",
+    "question": "What should I do if Teams is down in an emergency?",
+    "answer": "Contact your team or manager by phone or WhatsApp as soon as possible.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q14",
+    "question": "Can I use my personal laptop for work from home?",
+    "answer": "No. Use company-provided devices for all official work. Personal devices must not be used to access sensitive company data.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q15",
+    "question": "How is my performance measured when I work remotely?",
+    "answer": "Through clear deliverables and KPIs set by your manager, with regular check-ins. Consistent underperformance or poor communication can lead to a review of your WFH eligibility.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-03-Q16",
+    "question": "How do I get an exception to the WFH policy?",
+    "answer": "You need written approval from management.",
+    "category": "HR",
+    "topic": "working-arrangements",
+    "doc_id": "HR-03",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-04-Q01",
+    "question": "How do I submit a reimbursement?",
+    "answer": "Log in to Meridian Spend, click New Claim, add each expense with date, category, amount and purpose, upload receipts, and submit to your manager.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q02",
+    "question": "Do I need a receipt?",
+    "answer": "Yes for any expense above Rs 500. For smaller amounts a short written note is enough.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q03",
+    "question": "What is the deadline to submit a claim?",
+    "answer": "30 days from the expense date, or 7 days after returning from a business trip.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q04",
+    "question": "When will I get my reimbursement?",
+    "answer": "Claims approved by Finance by the 20th are paid in that month's salary. Later approvals are paid the following month.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q05",
+    "question": "What is the meal allowance for business travel?",
+    "answer": "Rs 1,500 per day in metro cities and Rs 1,000 per day elsewhere.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q06",
+    "question": "Is home internet reimbursed?",
+    "answer": "Only for approved fully remote employees, up to Rs 1,000 a month with the bill.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q07",
+    "question": "My claim was rejected. What now?",
+    "answer": "Open the claim in Meridian Spend to see the reason. You can correct it and resubmit within the original deadline or 7 days of the rejection, whichever is later.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-04-Q08",
+    "question": "Can I get an advance for a business trip?",
+    "answer": "Yes, for approved trips of 3 days or more. Settle it within 7 days of returning.",
+    "category": "HR",
+    "topic": "reimbursement",
+    "doc_id": "HR-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-05-Q01",
+    "question": "How often is the Code of Conduct reviewed?",
+    "answer": "Every year. Employees must acknowledge the updated version in Meridian People within 30 days of publication.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q02",
+    "question": "What happens if I do not acknowledge the updated Code?",
+    "answer": "You receive two reminders and then the matter is escalated to your manager and the Compliance Officer. You are still bound by the Code.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q03",
+    "question": "What values does Meridian emphasise?",
+    "answer": "Integrity, respect, accountability, customer focus and safety.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q04",
+    "question": "Who do I contact with a question about the Code of Conduct?",
+    "answer": "Your manager or hr@meridian.example.com for general questions, and the Compliance Officer at compliance@meridian.example.com for ethics, gifts, conflicts of interest or bribery questions.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q05",
+    "question": "Is my conversation with the Compliance Officer confidential?",
+    "answer": "Yes. Communications with the Compliance Officer are treated as confidential to the extent permitted by law.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q06",
+    "question": "What is Meridian's stance on discrimination?",
+    "answer": "Meridian strictly prohibits discrimination on any protected attribute, including race, religion, caste, gender, age, sexual orientation, marital status and disability. Employment decisions are made only on legitimate business reasons.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q07",
+    "question": "What happens if I breach confidentiality?",
+    "answer": "It is treated as a serious violation and may lead to immediate termination and legal action.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q08",
+    "question": "What happens if I do not return company assets after I leave?",
+    "answer": "The company may deduct the value of the unreturned assets from your final settlement or take legal action to recover them. Assets must be returned in good condition within the time set in your exit process.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q09",
+    "question": "Can I share confidential company information with people outside the company?",
+    "answer": "No. You must not share, copy or distribute confidential documents or data without authorisation, or use company information for personal gain.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-05-Q10",
+    "question": "Do I need to declare a conflict of interest?",
+    "answer": "Yes. Declare it in writing to your manager and HR as soon as you become aware of it.",
+    "category": "HR",
+    "topic": "conduct",
+    "doc_id": "HR-05",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q01",
+    "question": "How do I report harassment?",
+    "answer": "Write to the Internal Committee at ic@meridian.example.com or hr@meridian.example.com, or speak to any IC member. You can go directly to the IC without telling your manager.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q02",
+    "question": "What is the PCC or POSH Committee?",
+    "answer": "It is the Internal Committee that handles sexual-harassment complaints. It receives complaints, runs confidential and unbiased inquiries, recommends action, runs POSH awareness training and reviews the POSH policy every year.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q03",
+    "question": "Where can I find the POSH Committee members' contact details?",
+    "answer": "On the company intranet. They are available to employees and are not published outside the organisation.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q04",
+    "question": "How does the committee keep an inquiry confidential?",
+    "answer": "It restricts information to those directly involved, holds private interviews, keeps secure records and instructs everyone involved not to discuss the case outside the inquiry.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q05",
+    "question": "Is there a deadline to file a complaint?",
+    "answer": "A written complaint should be made within 3 months of the incident, extendable by up to 3 months for good reasons.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q06",
+    "question": "Will my complaint be kept confidential?",
+    "answer": "Yes. The identities of the complainant, the respondent and any witnesses are kept strictly confidential.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q07",
+    "question": "How long does the inquiry take?",
+    "answer": "The IC acknowledges within 3 working days and completes its inquiry within 90 days.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q08",
+    "question": "What happens to someone found guilty of harassment?",
+    "answer": "Action ranges from a written warning to suspension or termination, depending on severity.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-06-Q09",
+    "question": "Can I be punished for reporting?",
+    "answer": "No. Retaliation against a good-faith report is prohibited and can lead to termination of the person who retaliates.",
+    "category": "HR",
+    "topic": "workplace-safety",
+    "doc_id": "HR-06",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q01",
+    "question": "Can I accept a gift from a vendor?",
+    "answer": "Only small token gifts up to Rs 2,000 per gift and Rs 5,000 per year from one source. Cash and vouchers are never allowed. Never accept a gift during a tender or negotiation.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q02",
+    "question": "What if I receive a gift I cannot decline for cultural reasons?",
+    "answer": "Accept it for Meridian and report it to HR within 5 working days. You cannot keep it without telling HR, who will decide whether to keep, share, donate or return it.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q03",
+    "question": "Who do I contact if I am unsure about accepting a gift?",
+    "answer": "The Compliance Officer at compliance@meridian.example.com. Ask before you accept.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q04",
+    "question": "Who can approve an exception to the gifts policy?",
+    "answer": "Only the Compliance Officer or the HR department, in writing, in advance.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q05",
+    "question": "What is the limit for a business meal with a client?",
+    "answer": "Up to Rs 5,000 per person. Anything higher needs prior written approval.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-07-Q06",
+    "question": "What should I do if I see a colleague breaking the gifts policy?",
+    "answer": "Report it to the Compliance Officer or through the whistleblower channel. You are protected from retaliation.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-07",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q01",
+    "question": "How do I report a concern anonymously?",
+    "answer": "Use the anonymous form at https://ethics.meridian.example.com. You do not need to sign in or give your name, and you will receive a reference number.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q02",
+    "question": "What happens after I submit an anonymous report?",
+    "answer": "It is acknowledged within 3 working days, the Whistleblower Review Panel reviews it, and an independent investigator looks into it confidentially. You can check progress using your reference number.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q03",
+    "question": "Who is on the Whistleblower Review Panel?",
+    "answer": "Representatives from HR and the CEO's office.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q04",
+    "question": "Will I be punished for reporting?",
+    "answer": "No. Retaliation against a good-faith reporter is strictly prohibited and can lead to termination of the person who retaliates.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q05",
+    "question": "What if my report turns out to be wrong?",
+    "answer": "You are still protected if you reported in good faith. Only knowingly false or malicious reports are treated as violations.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q06",
+    "question": "How long does an investigation take?",
+    "answer": "The target is 30 days, with possible extensions for complex cases.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-08-Q07",
+    "question": "What if someone retaliates against a whistleblower?",
+    "answer": "It is treated as a serious violation of company policy and may lead to disciplinary action up to termination.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-08",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q01",
+    "question": "What should I do if I suspect a violation of the Anti-Bribery Policy?",
+    "answer": "Report it promptly to the Compliance Team at compliance@meridian.example.com or through the whistleblower channels. Reporting suspected violations is mandatory.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q02",
+    "question": "Will my inquiry to the Compliance Team be kept confidential?",
+    "answer": "Yes. Inquiries and reports are handled confidentially and your identity is protected to the extent permitted by law.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q03",
+    "question": "Does the anti-bribery policy apply to vendors and partners?",
+    "answer": "Yes. Business partners and third parties acting for Meridian must follow the policy. They are informed of it, but they are not required to take the same training as employees.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q04",
+    "question": "Are facilitation payments allowed?",
+    "answer": "No. Small payments to speed up routine government actions are prohibited.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q05",
+    "question": "Who handles questions about the Anti-Bribery Policy?",
+    "answer": "The Compliance Team at compliance@meridian.example.com.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-09-Q06",
+    "question": "How do I make sure my transaction records are accurate?",
+    "answer": "Record details promptly, double-check entries, keep supporting documents and follow the finance record-keeping procedures.",
+    "category": "HR",
+    "topic": "ethics",
+    "doc_id": "HR-09",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-10-Q01",
+    "question": "When is the performance review cycle?",
+    "answer": "The cycle runs from 1 April to 31 March, with a mid-year check-in in October and the annual review in March and April.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-10-Q02",
+    "question": "When do increments take effect?",
+    "answer": "From 1 April, and they are paid in the May payroll with arrears.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-10-Q03",
+    "question": "Am I eligible for the review if I joined in November?",
+    "answer": "Not for this cycle's increments, as the cut-off is 30 September. You get feedback at your 6-month mark and join the next cycle.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-10-Q04",
+    "question": "What is the rating scale?",
+    "answer": "1 to 5, from does not meet expectations to exceptional.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-10-Q05",
+    "question": "What if I disagree with my rating?",
+    "answer": "Write to your HR business partner within 10 working days to request a review by your department head and People Operations.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-10-Q06",
+    "question": "What is a PIP?",
+    "answer": "A 60-day Performance Improvement Plan with clear goals and fortnightly check-ins, for employees rated 1, or 2 for two consecutive cycles.",
+    "category": "HR",
+    "topic": "performance",
+    "doc_id": "HR-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-11-Q01",
+    "question": "How often are company policies reviewed?",
+    "answer": "At least annually, plus whenever there is a change in law, an incident, an audit finding or a major business change.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q02",
+    "question": "Will I be told if there are big changes to a policy?",
+    "answer": "Yes. Significant changes are announced by email and on Meridian People with a summary and effective date.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q03",
+    "question": "Can employees give feedback on policy updates?",
+    "answer": "Yes. Send it to hr@meridian.example.com.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q04",
+    "question": "What does \"Drafted by\" and \"Approved by\" mean on a policy?",
+    "answer": "Drafted by names the function that wrote it. Approved by names the leaders accountable for it. A draft that has not been reviewed and approved is not official.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q05",
+    "question": "How do I request an exception to a policy?",
+    "answer": "Send a written request to your manager and HR. Exceptions need prior written approval from the VP of People, or from the Compliance Officer for ethics policies.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q06",
+    "question": "What happens if someone violates a company policy?",
+    "answer": "Disciplinary action proportionate to the severity, from a warning up to termination, and possibly legal action if the violation causes harm.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-11-Q07",
+    "question": "What happens if I am accused of violating a policy?",
+    "answer": "You are told about the allegation, get a fair chance to respond and the matter is handled confidentially.",
+    "category": "HR",
+    "topic": "governance",
+    "doc_id": "HR-11",
+    "origin": "dataset-adapted"
+  },
+  {
+    "id": "HR-12-Q01",
+    "question": "What are the working hours?",
+    "answer": "Monday to Friday, 9 hours including a 1-hour break, with a flexible start between 9:00 and 10:30 and core hours of 10:30 to 16:30 IST.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-12-Q02",
+    "question": "How many public holidays are there?",
+    "answer": "12 fixed holidays plus 2 floating holidays. The list is in Meridian People.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-12-Q03",
+    "question": "How do floating holidays work?",
+    "answer": "Pick any 2 days from the festival list in Meridian People by 31 January. They cannot be carried over.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-12-Q04",
+    "question": "Is a public holiday counted as leave if it falls within my leave?",
+    "answer": "No. Public holidays inside a leave period are not deducted from your leave balance.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-12-Q05",
+    "question": "What if I am going to be late or absent unexpectedly?",
+    "answer": "Tell your manager before 10:30 that day and apply for leave in Meridian People within 2 working days.",
+    "category": "HR",
+    "topic": "working-time",
+    "doc_id": "HR-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "HR-13-Q01",
+    "question": "How should I communicate if I need to take a short break or will be away from my desk for a while during the workday?",
+    "answer": "If you need to take a short-term break, such as a 1–2-hour absence, a late start, or if you will be away from your keyboard for some time, you should update the 'Office Availability' channel. Additionally, update your status on MS Teams to reflect your availability, such as 'Be Right Back' for short breaks or 'Away with a status message' during lunch.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q02",
+    "question": "What are the expectations regarding daily scrum meetings and status updates on MS Teams?",
+    "answer": "Attendance at daily scrum meetings is compulsory. If you are unable to attend, you must inform the project manager in advance. On MS Teams, set your status to 'Available' when working, 'Be Right Back' for short breaks (10–15 minutes), 'Away with a status message' during lunch, and 'Offline with a status message' if logging out for the day or on leave.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q03",
+    "question": "What are the official communication guidelines, and how quickly should I respond to messages and emails?",
+    "answer": "Official communication should be conducted on MS Teams. In emergencies, you may use alternate channels like WhatsApp or phone. For emails, acknowledge receipt within one hour and respond within one business day. For Teams messages, respond within 10 minutes during working hours.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q04",
+    "question": "If I have an emergency and cannot use MS Teams, what should I do?",
+    "answer": "In case of an emergency where you cannot use MS Teams, you should use alternate communication channels such as WhatsApp or phone to inform your team or manager as soon as possible.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q05",
+    "question": "How is employee performance monitored and reviewed in a remote or hybrid work setting?",
+    "answer": "Managers set clear deliverables and key performance indicators (KPIs) for each employee. Regular check-ins and performance reviews are conducted to assess output and address any concerns. Consistent underperformance or lack of communication may lead to a review of the employee's eligibility for work-from-home or hybrid arrangements.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q06",
+    "question": "Are there any restrictions on device usage for accessing company data while working remotely?",
+    "answer": "Yes, employees are required to use company-provided devices for all official work. Personal devices should not be used to access sensitive company data to ensure data security and compliance with company policies.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q07",
+    "question": "How are exceptions to the remote work policy handled?",
+    "answer": "Any exceptions to the remote work policy guidelines require written approval from management. The policy is reviewed periodically and updated as needed to address changing requirements or circumstances.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q08",
+    "question": "What are the consequences of violating the WFH policy at Meridian?",
+    "answer": "At Meridian, violating the Work From Home (WFH) policy can result in a series of escalating consequences. The first instance of non-compliance may lead to a verbal or written warning. If violations continue, the second instance can result in a temporary suspension of WFH privileges. A third violation may lead to the permanent revocation of WFH privileges, requiring the employee to work from the office. Examples of policy violations include missing meetings without prior notice, being repeatedly unresponsive during working hours, frequent delays in completing tasks, or unauthorized absences.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q09",
+    "question": "What actions are considered violations of the WFH policy at Meridian?",
+    "answer": "Violations of the WFH policy at Meridian include failure to attend meetings without prior intimation, repeated unresponsiveness during working hours, frequent delays in task completion or missing deadlines, and unauthorized absences or misuse of WFH privileges. These actions can lead to disciplinary measures as outlined in the company's policy.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q10",
+    "question": "If I repeatedly miss deadlines while working from home at Meridian, what could happen?",
+    "answer": "If you repeatedly miss deadlines while working from home at Meridian, it is considered a violation of the WFH policy. The first instance may result in a verbal or written warning. Continued violations could lead to temporary suspension of your WFH privileges, and further non-compliance may result in permanent revocation of WFH privileges, requiring you to work from the office.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q11",
+    "question": "If someone at Meridian reports a concern, can they be punished or harassed for it?",
+    "answer": "No, Meridian does not allow any punishment, harassment, or adverse action against individuals who report concerns in good faith. Retaliation is strictly prohibited and can lead to disciplinary measures, including termination.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q12",
+    "question": "Does Meridian protect employees who report issues in good faith?",
+    "answer": "Yes, Meridian protects employees who report issues in good faith by strictly prohibiting any form of retaliation, harassment, or adverse action against them.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q13",
+    "question": "If I report a concern at Meridian, what protections do I have?",
+    "answer": "If you report a concern at Meridian in good faith, you are protected from any form of retaliation, harassment, or adverse action. The company treats any retaliation as a serious violation and may take disciplinary action, including termination, against those responsible.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q14",
+    "question": "Who should I contact if I have questions about the policy or want to report a complaint?",
+    "answer": "If you have any questions regarding the policy or wish to report a complaint, you should contact the Human Resources (HR) Department.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q15",
+    "question": "How often is the POSH policy reviewed, and who is responsible for it?",
+    "answer": "The POSH policy is reviewed annually by the PCC (Presiding Complaints Committee) to ensure its effectiveness and relevance.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q16",
+    "question": "Can employees give feedback on the POSH policy?",
+    "answer": "Yes, employees are encouraged to provide feedback on the POSH policy to support its continuous improvement.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q17",
+    "question": "Why is the POSH policy reviewed every year?",
+    "answer": "The POSH policy is reviewed annually to ensure it remains effective and relevant to the organization's needs and legal requirements.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q18",
+    "question": "Who communicates changes in the POSH policy to employees?",
+    "answer": "Changes in the POSH policy are communicated to employees by the organization through official channels, ensuring everyone is informed of any updates.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q19",
+    "question": "What is the role of the PCC in the POSH policy?",
+    "answer": "The PCC (Presiding Complaints Committee) is responsible for reviewing the POSH policy annually to maintain its effectiveness and relevance.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q20",
+    "question": "How can I get in touch with someone regarding the POSH policy at Meridian?",
+    "answer": "For any queries or clarifications regarding the POSH (Prevention of Sexual Harassment) policy at Meridian, you can email ic@meridian.example.com. Additionally, contact details for the POSH Committee (PCC) members are available on the company intranet.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q21",
+    "question": "How should employees ensure workspace and data security while working from home?",
+    "answer": "Employees must maintain a safe, quiet, and professional workspace at home, free from distractions. All company data and confidential information should be handled securely, following the organization's IT and data protection policies. It is mandatory to use company-provided devices for official work, and personal devices should not be used to access sensitive company data. Employees must not share passwords or allow unauthorized individuals to access company systems.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q22",
+    "question": "What is the company's policy on returning assets after employment ends?",
+    "answer": "The company's policy requires that all company-provided equipment and assets be returned in good condition upon termination of employment or when requested by the company. This must be done within the stipulated time frame.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q23",
+    "question": "What happens if I don't return company assets after leaving my job?",
+    "answer": "If you fail to return company assets after your employment ends, the company may take legal action or deduct the value of the unreturned assets from your final settlement.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q24",
+    "question": "Do I need to return company equipment in a specific condition?",
+    "answer": "Yes, all company-provided equipment and assets must be returned in good condition, as specified by the company's policy.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q25",
+    "question": "What types of legal action can the company take if I don't return their assets?",
+    "answer": "If you do not return company assets, the company may pursue legal action to recover the property or its value, which could include filing a civil lawsuit or reporting the matter to authorities, depending on the circumstances.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q26",
+    "question": "If I accidentally damage company equipment before returning it, what should I do?",
+    "answer": "If you accidentally damage company equipment, you should promptly inform your employer. The company may assess the damage and determine if repair or replacement costs will be deducted from your final settlement, as per company policy.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q27",
+    "question": "What are the rules regarding confidential information protection at a company?",
+    "answer": "All employees are required to protect the confidentiality of company information, client data, and proprietary materials. This includes not sharing, copying, or distributing confidential documents or data without authorization, not discussing sensitive company matters with individuals outside the organization, and not using company information for personal gain or to benefit a third party. Breaches of confidentiality are treated as serious violations and may result in immediate termination and legal action.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q28",
+    "question": "Why is protecting confidential information so important for a company?",
+    "answer": "Protecting confidential information is crucial for a company because it helps maintain trust with clients, safeguards proprietary materials, and prevents unauthorized use of sensitive data. Breaches of confidentiality can lead to financial losses, legal consequences, and damage to the company's reputation.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q29",
+    "question": "Can employees share confidential information with anyone inside the company?",
+    "answer": "Employees may only share confidential information with authorized individuals within the company. Disclosure to unauthorized individuals, even inside the company, is strictly prohibited unless there is prior written approval from management or it is required by law.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q30",
+    "question": "If an employee needs to disclose confidential information for legal reasons, what should they do?",
+    "answer": "If an employee is required by law to disclose confidential information, they should inform management as soon as possible and follow the company's procedures for legal disclosures to ensure compliance and proper handling of the information.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q31",
+    "question": "Can I carry forward my unused compensatory off to the next period?",
+    "answer": "No, unused compensatory off cannot be carried forward beyond the stipulated 60-day period from the date of accrual.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q32",
+    "question": "Is it possible to encash my compensatory off if I don't use it?",
+    "answer": "No, employees cannot encash compensatory off. It must be availed within the specified period or it will lapse.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q33",
+    "question": "Who needs to approve my compensatory off request?",
+    "answer": "Your compensatory off request must be approved by your reporting manager. Additionally, the leave should not impact project deliverables.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q34",
+    "question": "What happens if I don't use my compensatory off within 60 days?",
+    "answer": "If you do not use your compensatory off within 60 days from the date of accrual, it will expire and cannot be carried forward or encashed.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q35",
+    "question": "Is there any restriction on when I can take compensatory off?",
+    "answer": "Yes, compensatory off must be availed within 60 days of accrual, and it should not impact project deliverables. Approval from your reporting manager is also required.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q36",
+    "question": "If my project deliverables are at risk, can I still take compensatory off?",
+    "answer": "No, compensatory off should not be taken if it will impact project deliverables. Approval from your reporting manager is necessary to ensure business needs are met.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q37",
+    "question": "Can exceptions be made for compensatory off in special situations?",
+    "answer": "Yes, in exceptional circumstances where business needs require extended working hours beyond the prescribed limits, management may provide additional flexibility regarding compensatory off at their discretion.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q38",
+    "question": "Who has the authority to approve compensatory off for leadership roles?",
+    "answer": "The CEO has the authority to approve compensatory off for employees in leadership roles.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q39",
+    "question": "What happens if business needs require employees to work longer hours than usual?",
+    "answer": "If business needs require employees to work extended hours beyond the usual limits, management may exercise discretion to provide additional flexibility, which could include compensatory off or other arrangements.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q40",
+    "question": "Is compensatory off automatically granted to all employees who work extra hours?",
+    "answer": "No, compensatory off is not automatically granted to all employees who work extra hours. For management and leadership roles, it requires CEO approval, and in other cases, it is subject to management's discretion, especially in exceptional circumstances.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q41",
+    "question": "What should an employee do if declining a gift is impractical because of cultural customs?",
+    "answer": "If declining a gift is impractical due to cultural customs, the employee must report the gift to the Human Resources (HR) department for guidance.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q42",
+    "question": "Are there any exceptions to the policy on accepting gifts at work?",
+    "answer": "Yes, any exceptions to the policy on accepting gifts require prior written approval from the Compliance Officer or the HR department.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q43",
+    "question": "If I receive a gift that I can't decline due to cultural reasons, can I keep it without telling anyone?",
+    "answer": "No, if you receive a gift that you cannot decline due to cultural customs, you must report it to HR for guidance. You should not keep it without informing the appropriate department.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q44",
+    "question": "Who can approve exceptions to the company's gift acceptance policy?",
+    "answer": "Exceptions to the company's gift acceptance policy can only be approved in writing by the Compliance Officer or the HR department.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q45",
+    "question": "Why is it important to report gifts that can't be declined due to cultural customs?",
+    "answer": "Reporting gifts that cannot be declined due to cultural customs is important to ensure transparency and compliance with company policies. It helps prevent conflicts of interest and maintains ethical standards in the workplace.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q46",
+    "question": "If I want to accept a gift that is not allowed by policy, what should I do?",
+    "answer": "If you wish to accept a gift that is not allowed by company policy, you must seek prior written approval from the Compliance Officer or HR department before accepting the gift.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q47",
+    "question": "Who should I contact if I'm unsure about accepting a gift at Meridian?",
+    "answer": "If you are unsure about the appropriateness of accepting a gift at Meridian, you should seek guidance from either the Human Resources (HR) department or the Compliance Officer. They can provide clarification and help ensure you follow company policy.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q48",
+    "question": "Why does Meridian require documentation of gifts and entertainment?",
+    "answer": "Meridian requires documentation of gifts and entertainment above a certain value to ensure transparency, prevent conflicts of interest, and comply with legal and ethical standards. This process helps protect both the company and its employees from potential issues related to inappropriate gifts or entertainment.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q49",
+    "question": "If I am not sure whether a gift needs to be reported, what should I do?",
+    "answer": "If you are uncertain about whether a gift needs to be reported at Meridian, it is best to seek guidance from HR or the Compliance Officer. They can help you determine if the gift falls within the reporting requirements and advise you on the appropriate steps to take.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q50",
+    "question": "Are employees at Meridian encouraged to ask questions about the gift policy?",
+    "answer": "Yes, employees at Meridian are encouraged to seek guidance from HR or the Compliance Officer if they have any questions or uncertainties about the appropriateness of a gift or entertainment. This ensures that all actions are in line with company policy and ethical standards.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q51",
+    "question": "Can I report a suspicion of corruption at Meridian anonymously?",
+    "answer": "Yes, Meridian allows reports of suspected corruption to be made confidentially, either to the designated compliance officer or through the company's whistleblower mechanism. This ensures your identity is protected during the reporting process.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q52",
+    "question": "What protections are in place for whistleblowers at Meridian?",
+    "answer": "Meridian strictly prohibits any form of retaliation against individuals who report concerns or suspicions of bribery or corruption in good faith. This policy is designed to protect whistleblowers and encourage the reporting of unethical behavior.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q53",
+    "question": "Is retaliation allowed if someone reports corruption at Meridian?",
+    "answer": "No, retaliation is strictly prohibited at Meridian against anyone who reports concerns or suspicions of bribery or corruption in good faith. The company is committed to protecting individuals who come forward with such reports.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q54",
+    "question": "What is the purpose of a Whistleblower Policy?",
+    "answer": "A Whistleblower Policy is designed to encourage employees and stakeholders to report any known or suspected violations of laws, regulations, or company policies. It aims to protect individuals who report misconduct from retaliation and ensures that all reports are investigated thoroughly and confidentially.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q55",
+    "question": "What does it mean to report a suspected violation under the Whistleblower Policy?",
+    "answer": "Reporting a suspected violation under the Whistleblower Policy means informing the appropriate authorities or designated personnel within the organization about any actions or behaviors that may breach laws, regulations, or company policies. This can include fraud, corruption, safety violations, or other unethical conduct.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q56",
+    "question": "How does Meridian ensure impartiality and fairness when reviewing whistleblower reports?",
+    "answer": "Meridian ensures impartiality and fairness in reviewing whistleblower reports by having all reports reviewed by the Whistleblower Review Panel, which consists of representatives from HR and the CEO. This panel conducts an initial assessment to determine the validity of each report and ensures that all investigations are carried out impartially and confidentially, based on facts and evidence.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q57",
+    "question": "Can you explain the steps involved in the whistleblower investigation process at Meridian?",
+    "answer": "Certainly. The whistleblower investigation process at Meridian involves several steps: 1) Acknowledgment of the report within 3 working days, 2) Initial review by the Whistleblower Review Panel to assess validity, 3) A detailed and confidential investigation, 4) Implementation of corrective measures if misconduct is confirmed, 5) Providing updates and final resolution feedback to the whistleblower, and 6) Completing the investigation within 30 days, with possible extensions for complex cases.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q58",
+    "question": "What happens if someone knowingly makes a false whistleblower report at Meridian?",
+    "answer": "Knowingly making false or misleading accusations as a whistleblower at Meridian is considered a serious violation. Such actions may result in disciplinary measures, up to and including termination of employment.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q59",
+    "question": "How often is the whistleblower policy at Meridian reviewed and updated?",
+    "answer": "The whistleblower policy at Meridian is reviewed annually. Updates are made as necessary to reflect regulatory requirements, legal changes, and operational feedback, ensuring the policy remains current and effective.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q60",
+    "question": "Who should I contact if I have questions about the whistleblower policy at Meridian?",
+    "answer": "If you have any questions regarding the whistleblower policy at Meridian, you should contact the HR Team for assistance and clarification.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q61",
+    "question": "What is the purpose of the Compliance Team in relation to the Anti-Bribery and Anti-Corruption Policy?",
+    "answer": "The Compliance Team is responsible for overseeing the implementation and enforcement of the Anti-Bribery and Anti-Corruption Policy. They provide guidance, answer questions, and ensure that all employees understand and adhere to the policy's requirements.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q62",
+    "question": "What kind of questions can I ask the Compliance Team regarding the Anti-Bribery and Anti-Corruption Policy?",
+    "answer": "You can ask the Compliance Team any questions related to the interpretation, application, or requirements of the Anti-Bribery and Anti-Corruption Policy. This includes seeking clarification on acceptable practices, reporting procedures, or guidance on specific scenarios.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q63",
+    "question": "What should I do if I am unsure whether a situation violates the Anti-Bribery and Anti-Corruption Policy?",
+    "answer": "If you are unsure whether a situation may violate the Anti-Bribery and Anti-Corruption Policy, you should contact the Compliance Team for guidance. They can help you assess the situation and provide advice on the appropriate course of action.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q64",
+    "question": "What are some key responsibilities for maintaining ethical standards in financial transactions?",
+    "answer": "Key responsibilities for maintaining ethical standards in financial transactions include maintaining accurate and complete records of all transactions, avoiding any arrangements that could be perceived as corrupt or unethical, and reporting any suspected or actual violations of relevant policies immediately.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q65",
+    "question": "Can you give examples of arrangements that might be perceived as corrupt or unethical?",
+    "answer": "Examples of arrangements that might be perceived as corrupt or unethical include accepting gifts or favors in exchange for business decisions, engaging in conflicts of interest, offering or receiving bribes, or manipulating financial records to misrepresent the company's performance.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q66",
+    "question": "How does Meridian handle reports of bribery or corruption?",
+    "answer": "Meridian encourages both employees and third parties to report any concerns or suspicions related to bribery or corruption. Reports can be made confidentially to the designated compliance officer or through the company's whistleblower mechanism. The company strictly prohibits retaliation against individuals who report such concerns in good faith.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q67",
+    "question": "Who can I contact at Meridian if I want to report bribery?",
+    "answer": "If you wish to report bribery at Meridian, you can contact the designated compliance officer or use the company's whistleblower mechanism. Both options are available to ensure confidentiality and proper handling of your report.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q68",
+    "question": "What should I do if I suspect bribery at Meridian?",
+    "answer": "If you suspect bribery at Meridian, you are encouraged to report your concerns confidentially to the designated compliance officer or through the company's whistleblower mechanism. The company values good faith reporting and ensures protection against retaliation.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q69",
+    "question": "Are third parties allowed to report corruption at Meridian?",
+    "answer": "Yes, Meridian encourages not only employees but also third parties to report any concerns or suspicions regarding bribery or corruption. Reports can be made confidentially, and the company prohibits retaliation against those who report in good faith.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q70",
+    "question": "What does the anti-bribery and anti-corruption policy say about training and awareness for employees?",
+    "answer": "The policy states that all employees will receive regular training on anti-bribery and anti-corruption practices. This ensures that everyone is aware of the rules and how to comply with them.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q71",
+    "question": "What are ethical business practices according to Meridian?",
+    "answer": "According to Meridian, ethical business practices involve conducting business in a way that maintains the company's reputation for integrity and ethical conduct. This applies to all employees and associated third parties. It includes honesty, transparency, compliance with laws and regulations, avoiding conflicts of interest, and treating all stakeholders fairly and respectfully.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q72",
+    "question": "Why is it important for employees and third parties to follow ethical business practices at Meridian?",
+    "answer": "It is important for employees and third parties to follow ethical business practices at Meridian to protect the company's reputation, ensure compliance with legal and regulatory requirements, foster trust with clients and partners, and create a positive work environment. Upholding integrity and ethical conduct also helps prevent misconduct and supports long-term business success.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q73",
+    "question": "Can you give examples of actions that would be considered ethical business practices at Meridian?",
+    "answer": "Examples of ethical business practices at Meridian include being honest in all communications, respecting confidentiality agreements, reporting any conflicts of interest, complying with all applicable laws and regulations, and treating colleagues, clients, and partners with fairness and respect.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q74",
+    "question": "Are third-party vendors also required to follow Meridian's ethical business standards?",
+    "answer": "Yes, third-party vendors and associated partners are required to adhere to Meridian's ethical business standards. This ensures that all parties involved in business operations maintain the same level of integrity and ethical conduct, protecting the company's reputation and fostering trustworthy business relationships.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q75",
+    "question": "How does Meridian ensure compliance with its ethical business practices?",
+    "answer": "Meridian ensures compliance with its ethical business practices by providing training to employees, establishing clear policies and guidelines, conducting regular audits, and offering channels for reporting unethical behavior. The company also takes corrective action when violations occur to reinforce its commitment to integrity.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q76",
+    "question": "What are the consequences of not following ethical business practices at Meridian?",
+    "answer": "Failure to follow ethical business practices at Meridian can result in disciplinary action, which may include warnings, suspension, termination of employment, or termination of business relationships with third parties. Such actions are taken to uphold the company's standards of integrity and ethical conduct.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q77",
+    "question": "What are the consequences of failing to report suspected unethical behavior in the workplace?",
+    "answer": "Failing to report suspected unethical behavior can lead to legal consequences, damage to the organization's reputation, financial losses, and a decline in workplace morale. It may also result in disciplinary action against those who fail to report such behavior.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q78",
+    "question": "What is Meridian's approach to ethical growth?",
+    "answer": "Meridian is committed to ethical growth by prioritizing ethical business practices, transparency, and accountability. The company believes these values strengthen relationships with clients, employees, and stakeholders. By adhering to its Code of Business Conduct, Meridian ensures a responsible, compliant, and inclusive work culture.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q79",
+    "question": "Why is accountability important to Meridian?",
+    "answer": "Accountability is important to Meridian because it ensures that the company and its employees take responsibility for their actions. This fosters trust, encourages ethical behavior, and helps maintain strong relationships with clients, employees, and stakeholders.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q80",
+    "question": "What is the purpose of Meridian's Code of Business Conduct?",
+    "answer": "The purpose of Meridian's Code of Business Conduct is to provide guidelines for responsible and ethical behavior within the company. It helps ensure compliance with laws and regulations, promotes inclusivity, and supports a positive work culture.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q81",
+    "question": "Will I be informed if there are major changes to the company policy?",
+    "answer": "Yes, employees will be notified of any significant changes to the company policy.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q82",
+    "question": "What happens if the laws change before the annual policy review?",
+    "answer": "If applicable laws change before the scheduled annual review, the policy may be updated as necessary to maintain compliance.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q83",
+    "question": "How will employees be notified about significant policy changes?",
+    "answer": "Employees will be notified of significant policy changes through official company communication channels, such as email or internal announcements.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q84",
+    "question": "Are minor policy updates also communicated to employees?",
+    "answer": "While significant changes are always communicated, minor updates may not be individually announced but will be reflected in the updated policy document.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q85",
+    "question": "Can employees provide feedback on policy updates?",
+    "answer": "Yes, employees are often encouraged to provide feedback on policy updates, which can help ensure the policy remains effective and relevant.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q86",
+    "question": "What are the consequences of violating a company policy?",
+    "answer": "Violating a company policy can result in disciplinary actions such as warnings, suspension, or even termination of employment or business relationships. In some cases, non-compliance may also lead to legal action or criminal prosecution, depending on the severity and nature of the violation.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q87",
+    "question": "Can breaking company policy result in legal trouble?",
+    "answer": "Yes, breaking company policy can sometimes result in legal trouble. If the violation involves illegal activities or breaches of regulatory requirements, it may lead to legal action or even criminal prosecution in addition to internal disciplinary measures.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q88",
+    "question": "What disciplinary actions can a company take if someone doesn't follow its policies?",
+    "answer": "A company can take several disciplinary actions if someone fails to follow its policies. These actions may include verbal or written warnings, suspension, demotion, termination of employment, or ending business relationships. The specific action depends on the severity and frequency of the violation.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q89",
+    "question": "If an employee is terminated for policy violations, can they also face criminal charges?",
+    "answer": "Yes, if the policy violation involves illegal activities, such as fraud or theft, the employee may face criminal charges in addition to being terminated. The company may report the incident to law enforcement, which could lead to prosecution.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "HR-13-Q90",
+    "question": "Are business partners subject to the same consequences for policy violations as employees?",
+    "answer": "Business partners can also face serious consequences for policy violations, such as termination of the business relationship. If their actions are illegal or cause harm, they may also be subject to legal action or criminal prosecution, similar to employees.",
+    "category": "HR",
+    "topic": "policy-faq",
+    "doc_id": "HR-13",
+    "origin": "dataset-curated"
+  },
+  {
+    "id": "IT-01-Q01",
+    "question": "How do I reset my password?",
+    "answer": "Go to https://passwords.meridian.example.com, click Forgot Password, enter your employee ID and follow the instructions sent to your registered mobile number or personal email. If you are locked out and cannot use self-service, call IT on extension 2020.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q02",
+    "question": "How often do I have to change my password?",
+    "answer": "Every 180 days. You get reminders 14, 7 and 1 day before it expires.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q03",
+    "question": "My account is locked. What do I do?",
+    "answer": "It unlocks automatically after 15 minutes. To unlock immediately, use Unlock Account on the Self-Service Password Portal or call extension 2020.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q04",
+    "question": "Can I reuse an old password?",
+    "answer": "No. You cannot reuse any of your last 10 passwords.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q05",
+    "question": "I changed my password but my laptop still asks for the old one. Why?",
+    "answer": "The laptop caches your previous credential. Connect to the office network or VPN, lock the screen and sign in again with the new password.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q06",
+    "question": "What are the rules for a new password?",
+    "answer": "At least 14 characters, with at least one uppercase letter, one lowercase letter, one number and one symbol. It must not match any of your last 10 passwords.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q07",
+    "question": "How many wrong attempts lock my account?",
+    "answer": "After 5 failed sign-in attempts the account is locked for 15 minutes and then unlocks automatically.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q08",
+    "question": "What is the difference between resetting my password and unlocking my account?",
+    "answer": "Unlocking only ends a lockout after too many failed attempts and keeps your current password. Resetting sets a new password, which you need if you have forgotten it or it has expired. Both are available on the Self-Service Password Portal.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q09",
+    "question": "I have no access to my registered mobile number or personal email. How do I reset my password?",
+    "answer": "Self-service cannot verify you without them, so call the IT Service Desk on extension 2020. They verify you using your employee ID and a confirmation from your reporting manager, then reset the password.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q10",
+    "question": "When can I call IT about a password problem?",
+    "answer": "The IT Service Desk is staffed Monday to Friday, 8:00 to 20:00 IST on extension 2020. Outside those hours use the self-service portal, or raise a ticket at https://helpdesk.meridian.example.com and it is picked up when the desk opens.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q11",
+    "question": "My password expired while I was travelling and I cannot get on the VPN. What do I do?",
+    "answer": "Reset it on the Self-Service Password Portal from any browser, because the portal does not need the VPN. Then connect to the VPN with the new password. If self-service is not possible, call extension 2020.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q12",
+    "question": "I changed my password. Do I need to do anything on my phone?",
+    "answer": "Yes. Sign in again in the Outlook app with your Meridian ID and approve the MFA prompt. Until you do, mail on your phone stops syncing.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q13",
+    "question": "Will IT ever ask me for my password?",
+    "answer": "Never. Do not share your password with anyone, including the IT Service Desk. Anyone asking for it is not from IT.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-01-Q14",
+    "question": "How long until my new password works everywhere?",
+    "answer": "Within about two minutes across Meridian ID applications. Your laptop needs a lock and sign-in while connected to the office network or VPN to refresh its cached credential.",
+    "category": "IT",
+    "topic": "accounts",
+    "doc_id": "IT-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-02-Q01",
+    "question": "How do I set up MFA?",
+    "answer": "Install Microsoft Authenticator or Google Authenticator, then go to https://mfa.meridian.example.com, choose Add authenticator app and scan the QR code. Save your 10 backup codes.",
+    "category": "IT",
+    "topic": "security-authentication",
+    "doc_id": "IT-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-02-Q02",
+    "question": "I got a new phone. How do I move MFA over?",
+    "answer": "While you still have the old phone, sign in at https://mfa.meridian.example.com, remove the old device and add the new one. If the old phone is gone, use a backup code to sign in first.",
+    "category": "IT",
+    "topic": "security-authentication",
+    "doc_id": "IT-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-02-Q03",
+    "question": "I lost my phone and my backup codes. Can I still log in?",
+    "answer": "Call IT on extension 2020. After identity verification your MFA is reset within one working hour and you can enrol again.",
+    "category": "IT",
+    "topic": "security-authentication",
+    "doc_id": "IT-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-02-Q04",
+    "question": "My MFA code keeps being rejected.",
+    "answer": "The most common cause is the phone's clock. Turn on automatic date and time in your phone settings and try again. If it still fails, call extension 2020.",
+    "category": "IT",
+    "topic": "security-authentication",
+    "doc_id": "IT-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-02-Q05",
+    "question": "Is SMS allowed for MFA?",
+    "answer": "Only as a temporary fallback for up to 7 days. Switch to an authenticator app.",
+    "category": "IT",
+    "topic": "security-authentication",
+    "doc_id": "IT-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q01",
+    "question": "How do I connect to the VPN?",
+    "answer": "Open Meridian Connect, pick the India-Bengaluru gateway, sign in with your Meridian ID and approve the MFA prompt. When the green lock shows Connected you can reach internal systems.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q02",
+    "question": "Where do I get the VPN client?",
+    "answer": "It comes preinstalled on company laptops. If it is missing, install Meridian Connect from Software Center. Linux users install the meridianconnect package from the internal repository.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q03",
+    "question": "How do I install Meridian Connect on Windows?",
+    "answer": "Open Software Center, search for Meridian Connect and click Install. You do not need administrator rights. If Windows asks to allow a network adapter, click Yes.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q04",
+    "question": "How do I install Meridian Connect on a Mac?",
+    "answer": "Install it from Software Center, then open System Settings, Privacy and Security and click Allow for the Meridian Connect network extension. On Apple silicon Macs, restart once if the extension shows as waiting for approval.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q05",
+    "question": "How do I install the VPN on Linux?",
+    "answer": "Add the internal apt repository and key, run sudo apt install meridianconnect, then sign in with meridianconnect login and connect with meridianconnect up. Ubuntu 22.04 or later is supported.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q06",
+    "question": "Which operating systems are supported?",
+    "answer": "Windows 10 and 11 (64-bit), macOS 13 and later (Intel and Apple silicon) and Ubuntu 22.04 and later, all with Meridian Connect 4.2 or later.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q07",
+    "question": "I get \"Connection timed out\" from home.",
+    "answer": "Your home router may block UDP port 51820. In Meridian Connect go to Settings, Protocol and switch to TCP fallback.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q08",
+    "question": "Can I use the VPN on my personal laptop or phone?",
+    "answer": "No. Only company-managed devices can connect, because personal devices cannot be checked for disk encryption and security updates.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q09",
+    "question": "Do I need the VPN to read email?",
+    "answer": "No. Email, Teams and the people portal work without VPN. You need it for internal tools such as code repositories and shared drives.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q10",
+    "question": "Does the VPN slow down my normal web browsing?",
+    "answer": "No. Only traffic for internal systems goes through the VPN. Normal web browsing uses your own internet connection.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q11",
+    "question": "The VPN says authentication failed but my password works elsewhere. What should I check?",
+    "answer": "Check that your MFA code is current, because a wrong phone clock is the usual cause, so set date and time to automatic. Also check your password has not expired at https://passwords.meridian.example.com. If you recently changed your password, lock your laptop and sign in again so the cached credential updates, then reconnect.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q12",
+    "question": "I am connected but cannot open the finance portal or the shared drive. What do I try?",
+    "answer": "First confirm Meridian Connect shows Connected. Then disconnect, flush the DNS cache (ipconfig /flushdns on Windows or sudo dscacheutil -flushcache on macOS) and reconnect. If it still fails, check you have access to that system, because VPN access does not grant access to applications, and raise an Access request if you do not.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q13",
+    "question": "My VPN keeps disconnecting every few minutes. How do I fix it?",
+    "answer": "Move to a wired or 5 GHz Wi-Fi connection, turn off battery saver while connected, and switch to TCP fallback in Settings, Protocol if your router drops UDP. If it continues, raise a ticket with your version, operating system and the times it drops.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q14",
+    "question": "What should I include when I contact IT about a VPN problem?",
+    "answer": "Your Meridian Connect version, your operating system, the exact error text, the time it happened and what you have already tried. Call extension 2020 or raise a ticket at https://helpdesk.meridian.example.com.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-03-Q15",
+    "question": "What does \"device not compliant\" mean?",
+    "answer": "The VPN checks that your laptop has disk encryption on and security updates installed. Install pending operating system updates, restart and reconnect.",
+    "category": "IT",
+    "topic": "remote-access",
+    "doc_id": "IT-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-04-Q01",
+    "question": "How do I request a software licence?",
+    "answer": "Open https://helpdesk.meridian.example.com, choose Software, New Request, and give the software name, business reason and number of users. Your manager approves, the budget owner approves any cost, and IT Security reviews it. The target is 3 working days.",
+    "category": "IT",
+    "topic": "software",
+    "doc_id": "IT-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-04-Q02",
+    "question": "Can I install software myself?",
+    "answer": "You can install anything in Software Center yourself. Anything else needs an approved request, because standard users do not have administrator rights.",
+    "category": "IT",
+    "topic": "software",
+    "doc_id": "IT-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-04-Q03",
+    "question": "How long does a licence request take?",
+    "answer": "About 3 working days. If IT Security needs to review the vendor, it can take up to 7 working days.",
+    "category": "IT",
+    "topic": "software",
+    "doc_id": "IT-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-04-Q04",
+    "question": "Can I install open source software?",
+    "answer": "Yes, after a quick licence review through the same request form.",
+    "category": "IT",
+    "topic": "software",
+    "doc_id": "IT-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-04-Q05",
+    "question": "Who pays for the licence?",
+    "answer": "The budget owner of your cost centre, usually your department head.",
+    "category": "IT",
+    "topic": "software",
+    "doc_id": "IT-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-05-Q01",
+    "question": "How do I get access to a shared folder or application?",
+    "answer": "Raise an Access request at https://helpdesk.meridian.example.com with the application or folder name, access level and reason. The resource owner approves and IT grants it within about 2 working days.",
+    "category": "IT",
+    "topic": "access-management",
+    "doc_id": "IT-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-05-Q02",
+    "question": "Can I get administrator rights on my laptop?",
+    "answer": "Not permanently. You can request Just-In-Time elevation, which your manager approves and which gives you admin rights for 4 hours. Developers can apply for an engineering exception reviewed every 6 months.",
+    "category": "IT",
+    "topic": "access-management",
+    "doc_id": "IT-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-05-Q03",
+    "question": "My access to an application disappeared. Why?",
+    "answer": "Access that goes unused for 90 days is removed automatically in the quarterly review. Raise a new Access request to restore it.",
+    "category": "IT",
+    "topic": "access-management",
+    "doc_id": "IT-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-05-Q04",
+    "question": "Who approves access to the finance portal?",
+    "answer": "The resource owner and your department head both approve.",
+    "category": "IT",
+    "topic": "access-management",
+    "doc_id": "IT-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-06-Q01",
+    "question": "How do I get guest Wi-Fi access for a visitor?",
+    "answer": "Sign in at https://guest.meridian.example.com, click Create guest pass, enter the visitor's name and email. They receive credentials valid for 1 day, extendable up to 5 days.",
+    "category": "IT",
+    "topic": "network",
+    "doc_id": "IT-06",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-06-Q02",
+    "question": "Can I connect my personal phone to the corporate Wi-Fi?",
+    "answer": "No. Personal devices use Meridian-Guest only, which gives internet access without access to internal systems.",
+    "category": "IT",
+    "topic": "network",
+    "doc_id": "IT-06",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-06-Q03",
+    "question": "Can the visitor's guest pass last longer than a day?",
+    "answer": "Yes. The host can extend it up to a maximum of 5 days.",
+    "category": "IT",
+    "topic": "network",
+    "doc_id": "IT-06",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-06-Q04",
+    "question": "The office Wi-Fi is slow on my floor. What should I do?",
+    "answer": "Raise a ticket with the floor, the zone and the times it is slow so the network team can survey it.",
+    "category": "IT",
+    "topic": "network",
+    "doc_id": "IT-06",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-07-Q01",
+    "question": "How do I set up my work email on my phone?",
+    "answer": "Install the Microsoft Outlook app, tap Add account, enter your work email, sign in with Meridian ID and approve MFA. Accept the Company Portal device management profile when asked.",
+    "category": "IT",
+    "topic": "email",
+    "doc_id": "IT-07",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-07-Q02",
+    "question": "Can I use the built-in Mail app on my iPhone?",
+    "answer": "No. Only the Outlook mobile app is supported, because it can enforce company security controls.",
+    "category": "IT",
+    "topic": "email",
+    "doc_id": "IT-07",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-07-Q03",
+    "question": "Can Meridian see my personal photos or messages?",
+    "answer": "No. The device management profile only controls work data in the Outlook app. IT can wipe work data only.",
+    "category": "IT",
+    "topic": "email",
+    "doc_id": "IT-07",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-07-Q04",
+    "question": "My phone says it is not compliant.",
+    "answer": "Update the operating system to the latest version and make sure a screen lock PIN of at least 6 digits is set.",
+    "category": "IT",
+    "topic": "email",
+    "doc_id": "IT-07",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-08-Q01",
+    "question": "How do I get access to the marketing or finance shared drive?",
+    "answer": "Raise an Access request at https://helpdesk.meridian.example.com naming the drive. The folder owner approves and IT grants it within about 2 working days.",
+    "category": "IT",
+    "topic": "storage",
+    "doc_id": "IT-08",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-08-Q02",
+    "question": "The S: drive is missing. How do I map it?",
+    "answer": "Connect to the office network or VPN, then use Map network drive with `\\\\files.meridian.example.com\\shared`. On Mac use Connect to Server with `smb://files.meridian.example.com/shared`.",
+    "category": "IT",
+    "topic": "storage",
+    "doc_id": "IT-08",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-08-Q03",
+    "question": "I deleted a file by mistake. Can it be recovered?",
+    "answer": "Check the recycle bin, which keeps files for 30 days. IT can restore from backup for up to 90 days if you raise a request.",
+    "category": "IT",
+    "topic": "storage",
+    "doc_id": "IT-08",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-08-Q04",
+    "question": "How much OneDrive storage do I get?",
+    "answer": "1 TB per employee.",
+    "category": "IT",
+    "topic": "storage",
+    "doc_id": "IT-08",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-08-Q05",
+    "question": "Can I store work files on a USB stick or personal Google Drive?",
+    "answer": "No. Use OneDrive or the team shared drive.",
+    "category": "IT",
+    "topic": "storage",
+    "doc_id": "IT-08",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-09-Q01",
+    "question": "How do I set up the printer on my laptop?",
+    "answer": "Install Meridian Print from Software Center, then print to Meridian-Print-Secure and release the job at any printer using your badge.",
+    "category": "IT",
+    "topic": "printing",
+    "doc_id": "IT-09",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-09-Q02",
+    "question": "Why does my print job not come out?",
+    "answer": "You must tap your badge at a printer to release it. Jobs are deleted after 24 hours. If the queue is stuck, cancel and resubmit from Meridian Print.",
+    "category": "IT",
+    "topic": "printing",
+    "doc_id": "IT-09",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-09-Q03",
+    "question": "How do I scan a document to email?",
+    "answer": "Tap your badge at the printer, choose Scan to Email and the PDF arrives in your inbox.",
+    "category": "IT",
+    "topic": "printing",
+    "doc_id": "IT-09",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-09-Q04",
+    "question": "Can I print from home?",
+    "answer": "No. Printing from home is not supported.",
+    "category": "IT",
+    "topic": "printing",
+    "doc_id": "IT-09",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-10-Q01",
+    "question": "How do I report a phishing email?",
+    "answer": "Click Report Phish in Outlook, or forward it as an attachment to security@meridian.example.com. Do not click links or open attachments.",
+    "category": "IT",
+    "topic": "security-awareness",
+    "doc_id": "IT-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-10-Q02",
+    "question": "I clicked a link in a suspicious email. What should I do?",
+    "answer": "Disconnect from the network, call IT on extension 2020 and press 1 for security incidents (24x7), and reset your password from another device.",
+    "category": "IT",
+    "topic": "security-awareness",
+    "doc_id": "IT-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-10-Q03",
+    "question": "Will I get in trouble for reporting my own mistake?",
+    "answer": "No. Fast reporting is encouraged and is never penalised.",
+    "category": "IT",
+    "topic": "security-awareness",
+    "doc_id": "IT-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-10-Q04",
+    "question": "Will IT ever ask for my password or MFA code?",
+    "answer": "Never. Anyone asking for them is not from Meridian IT.",
+    "category": "IT",
+    "topic": "security-awareness",
+    "doc_id": "IT-10",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-11-Q01",
+    "question": "What should I do if my laptop is stolen?",
+    "answer": "Call extension 2020 and press 1 within 24 hours, or email security@meridian.example.com. IT locks and wipes the laptop. File a police complaint and share the copy with IT Asset Management.",
+    "category": "IT",
+    "topic": "hardware-lifecycle",
+    "doc_id": "IT-11",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-11-Q02",
+    "question": "How long does a replacement laptop take?",
+    "answer": "A standard replacement is issued within 3 working days of your manager's approval.",
+    "category": "IT",
+    "topic": "hardware-lifecycle",
+    "doc_id": "IT-11",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-11-Q03",
+    "question": "How often are laptops replaced?",
+    "answer": "Every 4 years. IT contacts you 60 days before your refresh date.",
+    "category": "IT",
+    "topic": "hardware-lifecycle",
+    "doc_id": "IT-11",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-11-Q04",
+    "question": "What happens to my laptop when I resign?",
+    "answer": "Return it, with the charger and badge, on or before your last working day. Remote employees get a prepaid courier pickup. Full and final settlement waits for IT clearance.",
+    "category": "IT",
+    "topic": "hardware-lifecycle",
+    "doc_id": "IT-11",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-12-Q01",
+    "question": "How do I contact IT?",
+    "answer": "Call extension 2020 (8:00 to 20:00 IST, Monday to Friday), use https://helpdesk.meridian.example.com or email itsupport@meridian.example.com. For security incidents and critical outages press 1 for 24x7 support.",
+    "category": "IT",
+    "topic": "service-management",
+    "doc_id": "IT-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-12-Q02",
+    "question": "What are the ticket priorities and response times?",
+    "answer": "Critical: 15-minute response, 4-hour resolution target. High: 1 hour and 1 working day. Medium: 4 hours and 3 working days. Low: 1 working day and 5 working days.",
+    "category": "IT",
+    "topic": "service-management",
+    "doc_id": "IT-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-12-Q03",
+    "question": "What does \"Waiting for Customer\" mean?",
+    "answer": "The agent needs more information from you. The SLA clock is paused until you reply, and the ticket auto-closes after 5 working days with no reply.",
+    "category": "IT",
+    "topic": "service-management",
+    "doc_id": "IT-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "IT-12-Q04",
+    "question": "How long until my ticket is closed?",
+    "answer": "After resolution, the ticket closes when you confirm the fix or after 5 working days without a reply.",
+    "category": "IT",
+    "topic": "service-management",
+    "doc_id": "IT-12",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-01-Q01",
+    "question": "What do I do on my first day?",
+    "answer": "Arrive at 9:45, collect your visitor pass at reception, meet People Operations for document verification, collect your laptop from IT, attend the induction, have lunch with your buddy and meet your manager.",
+    "category": "Onboarding",
+    "topic": "first-day",
+    "doc_id": "ONB-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-01-Q02",
+    "question": "What documents should I bring?",
+    "answer": "Government photo ID, address proof, PAN card, education and previous-employment certificates, your relieving letter, 4 passport photos and a cancelled cheque or passbook page.",
+    "category": "Onboarding",
+    "topic": "first-day",
+    "doc_id": "ONB-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-01-Q03",
+    "question": "When do I get my employee ID card?",
+    "answer": "Within 2 working days. You get a temporary badge on day one.",
+    "category": "Onboarding",
+    "topic": "first-day",
+    "doc_id": "ONB-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-01-Q04",
+    "question": "What if I am joining remotely?",
+    "answer": "Your laptop is couriered 2 working days before your start date and you join a virtual welcome call at 10:00 on day one.",
+    "category": "Onboarding",
+    "topic": "first-day",
+    "doc_id": "ONB-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-01-Q05",
+    "question": "What time should I arrive on day one?",
+    "answer": "9:45 at the ground-floor reception.",
+    "category": "Onboarding",
+    "topic": "first-day",
+    "doc_id": "ONB-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-02-Q01",
+    "question": "When do I get my laptop?",
+    "answer": "Office joiners collect it from the IT desk on day one between 10:30 and 11:30. Remote joiners receive it by courier 2 working days before their start date.",
+    "category": "Onboarding",
+    "topic": "equipment",
+    "doc_id": "ONB-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-02-Q02",
+    "question": "What laptop will I get?",
+    "answer": "Engineering and Data roles get a MacBook Pro 14-inch with 32 GB RAM. All other roles get a Dell Latitude 14-inch with 16 GB RAM.",
+    "category": "Onboarding",
+    "topic": "equipment",
+    "doc_id": "ONB-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-02-Q03",
+    "question": "Will my email and accounts be ready on day one?",
+    "answer": "Yes. IT creates your Meridian ID and email before you join. You set up MFA on day one with IT.",
+    "category": "Onboarding",
+    "topic": "equipment",
+    "doc_id": "ONB-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-02-Q04",
+    "question": "Can I get extra accessories like a mouse or keyboard?",
+    "answer": "Yes, on request. An external monitor is available at your desk in the office.",
+    "category": "Onboarding",
+    "topic": "equipment",
+    "doc_id": "ONB-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-02-Q05",
+    "question": "How do I request additional application access?",
+    "answer": "Your manager raises an Access request on the helpdesk portal. It usually takes about 2 working days.",
+    "category": "Onboarding",
+    "topic": "equipment",
+    "doc_id": "ONB-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q01",
+    "question": "How do I enrol in insurance?",
+    "answer": "Log in to Meridian People, go to Benefits, Enrol, add your dependants and nominees and submit. You must do this within 30 days of joining.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q02",
+    "question": "How much is the health insurance cover?",
+    "answer": "Rs 5 lakh per family, covering you, your spouse and up to 2 children, fully paid by Meridian.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q03",
+    "question": "Can I add my parents?",
+    "answer": "Yes, through an optional top-up. The premium is deducted from your salary at group rates.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q04",
+    "question": "What if I miss the 30-day enrolment window?",
+    "answer": "You can enrol in the annual window in April or after a qualifying life event such as marriage or birth of a child.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q05",
+    "question": "When will I receive my insurance card?",
+    "answer": "Within 7 working days of submitting your enrolment.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q06",
+    "question": "Can I add my newborn to the policy?",
+    "answer": "Yes, within 30 days of birth by submitting the birth certificate in Meridian People.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-03-Q07",
+    "question": "How much life insurance do I have?",
+    "answer": "Group Term Life cover of 3 times your annual basic salary, paid by the company.",
+    "category": "Onboarding",
+    "topic": "benefits",
+    "doc_id": "ONB-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-04-Q01",
+    "question": "Who is my buddy and how long does the programme last?",
+    "answer": "Your buddy is named in your pre-joining email. The programme lasts 90 days.",
+    "category": "Onboarding",
+    "topic": "buddy",
+    "doc_id": "ONB-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-04-Q02",
+    "question": "How often will I meet my buddy?",
+    "answer": "Daily in week one, weekly during weeks 2 to 4, and every 2 weeks in months 2 and 3.",
+    "category": "Onboarding",
+    "topic": "buddy",
+    "doc_id": "ONB-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-04-Q03",
+    "question": "Is my buddy my manager?",
+    "answer": "No. A buddy is a peer in a different reporting line who helps you settle in. They do not evaluate your performance.",
+    "category": "Onboarding",
+    "topic": "buddy",
+    "doc_id": "ONB-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-04-Q04",
+    "question": "What if I want a different buddy?",
+    "answer": "Tell your HR business partner and we will reassign you.",
+    "category": "Onboarding",
+    "topic": "buddy",
+    "doc_id": "ONB-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q01",
+    "question": "How long is the probation period?",
+    "answer": "6 months from your date of joining.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q02",
+    "question": "What is the notice period during probation?",
+    "answer": "15 days by either side. After confirmation it becomes 60 days.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q03",
+    "question": "Can my probation be extended?",
+    "answer": "Yes, once, by up to 3 months, with a written improvement plan.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q04",
+    "question": "Can I take leave during probation?",
+    "answer": "Casual and sick leave are available pro-rata from joining. Earned leave accrues but can be taken only after confirmation.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q05",
+    "question": "When will I get my confirmation letter?",
+    "answer": "Within 7 working days of the end of your probation, provided your manager has recommended confirmation.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "ONB-05-Q06",
+    "question": "Am I automatically confirmed after 6 months?",
+    "answer": "No. You remain on probation until you receive a written confirmation letter.",
+    "category": "Onboarding",
+    "topic": "probation",
+    "doc_id": "ONB-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q01",
+    "question": "When is payday?",
+    "answer": "The last working day of each month. If that is a weekend or bank holiday, you are paid on the previous working day.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q02",
+    "question": "When do I get my payslip?",
+    "answer": "On the 2nd working day of the next month in Meridian People, with an email alert.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q03",
+    "question": "What is the payroll cut-off date?",
+    "answer": "The 20th of the month. Leave, attendance and reimbursement inputs after that go into the next month's payroll.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q04",
+    "question": "What is my payslip password?",
+    "answer": "Your date of birth in DDMMYYYY format followed by the last 4 digits of your PAN.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q05",
+    "question": "When do I get my final settlement after resigning?",
+    "answer": "Within 45 days of your last working day, subject to exit clearances.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-01-Q06",
+    "question": "How is my first month's salary calculated?",
+    "answer": "Pro-rated for the days you worked in the month you joined.",
+    "category": "Payroll",
+    "topic": "payday",
+    "doc_id": "PAY-01",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q01",
+    "question": "What is included in my CTC?",
+    "answer": "Basic, HRA, special allowance, employer PF, gratuity provision, group insurance premium and, if applicable, variable pay.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q02",
+    "question": "What percentage of CTC is basic salary?",
+    "answer": "40 percent of fixed CTC.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q03",
+    "question": "How is HRA calculated?",
+    "answer": "50 percent of basic in the six metro cities Bengaluru, Mumbai, Delhi, Chennai, Kolkata and Hyderabad, and 40 percent elsewhere.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q04",
+    "question": "How much PF is deducted?",
+    "answer": "12 percent of basic salary from you, and the company contributes an equal 12 percent.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q05",
+    "question": "Why is my take-home lower than CTC divided by 12?",
+    "answer": "CTC includes employer PF, gratuity, insurance and variable pay that are not paid monthly, and your pay also has PF, professional tax and TDS deductions.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-02-Q06",
+    "question": "How can I estimate my take-home pay?",
+    "answer": "Use the take-home calculator in Meridian People, Payroll.",
+    "category": "Payroll",
+    "topic": "compensation",
+    "doc_id": "PAY-02",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q01",
+    "question": "Step 1: Declaration (April to May)",
+    "answer": "1. Log in to Meridian People, **Payroll, Tax Declaration**. 2. Choose your **tax regime** for the year, new or old. 3. If you choose the old regime, enter your planned investments and expenses, such as Section 80C investments, health insurance premium, home loan interest, HRA rent paid and National Pension System contributions. 4. Submit before **30 April**. New joiners declare within 30 days of joining. If you do not choose, you are placed on the **default new regime**, which does not take most deductions into account.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q02",
+    "question": "Step 2: Proof submission (December to January)",
+    "answer": "1. From **1 December to 15 January**, upload proofs for the declared items in Meridian People. 2. Payroll verifies the proofs by **31 January**. 3. Declared items for which **no valid proof** is submitted are disallowed, and the tax difference is recovered from the **February and March** salaries.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q03",
+    "question": "How do I submit my tax declaration?",
+    "answer": "In Meridian People, go to Payroll, Tax Declaration, choose your tax regime, enter your planned investments if you choose the old regime, and submit by 30 April.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q04",
+    "question": "What is the deadline to submit tax proofs?",
+    "answer": "Between 1 December and 15 January. Payroll verifies them by 31 January.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q05",
+    "question": "What happens if I do not submit proofs?",
+    "answer": "Items without valid proof are disallowed and the extra tax is recovered from the February and March salaries.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q06",
+    "question": "Which tax regime am I in if I do not choose?",
+    "answer": "The default new regime.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q07",
+    "question": "When do I get my Form 16?",
+    "answer": "By 15 June each year, in Meridian People.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q08",
+    "question": "What do I need to claim HRA?",
+    "answer": "Rent receipts, and the landlord's PAN if your annual rent exceeds Rs 1,00,000.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-03-Q09",
+    "question": "I joined mid-year. How do I handle my previous employer's income?",
+    "answer": "Submit Form 12B and your previous employer's Form 16 so that TDS is computed on your combined income.",
+    "category": "Payroll",
+    "topic": "tax",
+    "doc_id": "PAY-03",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q01",
+    "question": "How does ESOP vesting work?",
+    "answer": "The standard schedule is 4 years with a 1-year cliff. 25 percent vests at 12 months, then the remaining 75 percent vests monthly over the next 36 months.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q02",
+    "question": "What happens to my options if I resign?",
+    "answer": "Unvested options lapse on your last working day. You have 90 days to exercise vested options.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q03",
+    "question": "When can I exercise my vested options?",
+    "answer": "In the exercise windows in May and November, each open for 30 days, through Meridian People, Equity, Exercise.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q04",
+    "question": "What is the cliff?",
+    "answer": "No options vest in the first 12 months. At 12 months, 25 percent vest at once.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q05",
+    "question": "Where can I see my stock option grant?",
+    "answer": "In your ESOP grant letter and on the Equity tab in Meridian People.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-04-Q06",
+    "question": "Does unpaid leave affect vesting?",
+    "answer": "Yes. Total unpaid leave beyond 30 days pauses vesting for that period.",
+    "category": "Payroll",
+    "topic": "equity",
+    "doc_id": "PAY-04",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q01",
+    "question": "My salary is lower than usual. Why?",
+    "answer": "Check your payslip for loss of pay days, tax changes, a missing reimbursement or a new deduction. If it still looks wrong, email payroll@meridian.example.com within 15 days.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q02",
+    "question": "How do I change my bank account for salary?",
+    "answer": "Update it in Meridian People, Profile, Bank with a cancelled cheque. Changes made before the 15th apply to that month.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q03",
+    "question": "How do I get a salary certificate?",
+    "answer": "Request it in Meridian People under Documents, Letters. It is issued within 2 working days.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q04",
+    "question": "How is a loss-of-pay day calculated?",
+    "answer": "1/30 of your monthly gross salary for each day.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q05",
+    "question": "How do I transfer my PF from my previous employer?",
+    "answer": "File a transfer claim on the EPFO portal with your UAN. The employer approves it within 5 working days.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  },
+  {
+    "id": "PAY-05-Q06",
+    "question": "How quickly will payroll respond to my query?",
+    "answer": "Within 2 working days of your email to payroll@meridian.example.com.",
+    "category": "Payroll",
+    "topic": "payroll-support",
+    "doc_id": "PAY-05",
+    "origin": "synthetic"
+  }
+]

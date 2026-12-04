@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[project]
+name = "smartdesk"
+version = "0.1.0"
+description = "SmartDesk AI: IT & HR help desk agent"
+requires-python = ">=3.11"
+dependencies = [
+  "langgraph",
+  "langgraph-checkpoint-sqlite",
+  "langgraph-checkpoint-postgres",
+  "psycopg[binary,pool]",
+  "redis",
+  "chainlit",
+  "pydantic",
+  "pydantic-settings",
+  "chromadb",
+  "openai",
+  "tiktoken",
+  "rank-bm25",
+  "sentence-transformers",
+  "httpx",
+  "mcp",
+  "langsmith",
+  "tenacity",
+  "pyyaml",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "pytest-asyncio", "respx", "ruff", "fakeredis"]
+# Secrets from Azure Key Vault instead of .env (see docs/operations.md)
+azure = ["azure-identity", "azure-keyvault-secrets"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["capstone.venv", "build", "smartdesk.egg-info"]
+
+[tool.ruff.lint]
+select = ["E", "F"]
+# Long lines in strings, comments and tables are kept as written; the formatter wraps code.
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Print why a test was skipped (for example, no API key), so a skip is never a mystery.
+addopts = "-rs"
+# "tests" is on the path so test helpers import as plain modules. We do NOT use `from tests.x`,
+# because some installed packages ship a top-level package named "tests" that would shadow ours.
+pythonpath = [".", "tests"]
+markers = [
+  "integration: reads the real knowledge base in kb/raw",
+  "live: needs the real OpenAI index (skipped automatically when it is not built)",
+  "model: needs the cross-encoder model (downloads about 90 MB the first time; skipped if unavailable)",
+]

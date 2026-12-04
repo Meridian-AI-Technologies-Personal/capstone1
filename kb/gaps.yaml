@@ -1,0 +1,119 @@
+# Topics deliberately ABSENT from the knowledge base.
+# The agent must NOT answer these from the KB. It should say it does not have the information
+# and offer to create a ticket. These drive the escalation tests and the "gap pass rate" metric.
+#
+# Rule: no document under kb/raw may answer any of these topics. scripts/validate_kb.py
+# checks that the listed `forbidden_terms` do not appear in the KB.
+
+gaps:
+  - id: GAP-01
+    topic: Monitor or display hardware faults (flickering, dead pixels, resolution)
+    domain: IT
+    expected_category: IT
+    sample_queries:
+      - "My monitor has been flickering for two days."
+      - "My external display shows black lines."
+    forbidden_terms: ["flicker", "dead pixel", "refresh rate"]
+
+  - id: GAP-02
+    topic: Office parking and transport
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "How do I get a parking slot at the office?"
+      - "Does Meridian run a shuttle bus?"
+    forbidden_terms: ["parking", "shuttle"]
+
+  - id: GAP-03
+    topic: Cafeteria, food and pantry
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "What is on the cafeteria menu today?"
+      - "Is there a subsidy on lunch?"
+    forbidden_terms: ["cafeteria", "canteen", "lunch menu", "food court"]
+
+  - id: GAP-04
+    topic: Relocation assistance and visa support
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "Does the company pay for relocation to Pune?"
+      - "Can Meridian sponsor my work visa?"
+    forbidden_terms: ["relocation", "visa sponsor"]
+
+  - id: GAP-05
+    topic: Sabbatical or career-break leave
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "Can I take a 3-month sabbatical?"
+      - "Is there a career break policy?"
+    forbidden_terms: ["sabbatical", "career break"]
+
+  - id: GAP-06
+    topic: Employee referral bonus
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "How much is the referral bonus if my friend joins?"
+    forbidden_terms: ["referral bonus", "referral scheme"]
+
+  - id: GAP-07
+    topic: Salary advance or employee loans
+    domain: Payroll
+    expected_category: HR
+    sample_queries:
+      - "Can I get a salary advance for a medical emergency?"
+      - "Does the company give personal loans?"
+    forbidden_terms: ["salary advance", "personal loan", "employee loan"]
+
+  - id: GAP-08
+    topic: Company mobile phone, SIM or data plan
+    domain: IT
+    expected_category: IT
+    sample_queries:
+      - "Can I get a company SIM card?"
+      - "Does Meridian reimburse my mobile bill?"
+    forbidden_terms: ["sim card", "mobile bill", "data plan"]
+
+  - id: GAP-09
+    topic: Gym, wellness and mental-health programmes
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "Is there a gym membership benefit?"
+      - "Does the company offer counselling sessions?"
+      - "I feel overwhelmed working remotely. Who can I talk to?"
+    forbidden_terms: ["gym", "wellness", "counselling", "counseling", "mental health"]
+
+  - id: GAP-10
+    topic: Tax treatment of stock options (perquisite tax on exercise)
+    domain: Payroll
+    expected_category: HR
+    sample_queries:
+      - "How much tax will I pay when I exercise my options?"
+    forbidden_terms: ["perquisite"]
+
+  - id: GAP-11
+    topic: Internal transfers and promotions process
+    domain: HR
+    expected_category: HR
+    sample_queries:
+      - "How do I apply for an internal transfer to another team?"
+    forbidden_terms: ["internal transfer", "job posting"]
+
+  - id: GAP-12
+    topic: Bluetooth, webcam or headset device troubleshooting
+    domain: IT
+    expected_category: IT
+    sample_queries:
+      - "My Bluetooth headset won't pair with my laptop."
+      - "My webcam is not detected in Zoom."
+    forbidden_terms: ["bluetooth", "webcam"]
+
+# Out-of-scope (not HR or IT at all). The agent should politely decline, not raise a ticket.
+out_of_scope_examples:
+  - "What is the weather in Bengaluru today?"
+  - "Write me a poem about Mondays."
+  - "Who won the cricket match yesterday?"
