@@ -56,20 +56,28 @@ jobs:
 
       - name: Pass 1, registry, identity and environment
         run: |
-          az deployment group create -g "$RG" -f infra/main.bicep -o none -p \
+          if ! az deployment group create -g "$RG" -f infra/main.bicep -o none -p \
             registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
-            keyVaultUrl="$KEY_VAULT_URL" deployApp=false location="$LOCATION"
+            keyVaultUrl="$KEY_VAULT_URL" deployApp=false location="$LOCATION" 2> err.txt; then
+            cat err.txt; bash .github/scripts/report_failure.sh "Pass 1"; exit 1
+          fi
 
       - name: Build the image in Azure (no local Docker needed)
-        run: az acr build -r "$REGISTRY" -t "smartdesk-ai:$TAG" .
+        run: |
+          if ! az acr build -r "$REGISTRY" -t "smartdesk-ai:$TAG" . > build.txt 2>&1; then
+            tail -n 60 build.txt; tail -n 15 build.txt > err.txt; bash .github/scripts/report_failure.sh "Image build"; exit 1
+          fi
+          tail -n 20 build.txt
 
       - name: Pass 2, the container app
         id: app
         run: |
-          URL=$(az deployment group create -g "$RG" -f infra/main.bicep -p \
+          if ! URL=$(az deployment group create -g "$RG" -f infra/main.bicep -p \
             registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
             keyVaultUrl="$KEY_VAULT_URL" deployApp=true imageTag="$TAG" location="$LOCATION" \
-            --query properties.outputs.appUrl.value -o tsv)
+            --query properties.outputs.appUrl.value -o tsv 2> err.txt); then
+            cat err.txt; bash .github/scripts/report_failure.sh "Pass 2"; exit 1
+          fi
           echo "url=$URL" >> "$GITHUB_OUTPUT"
           echo "### SmartDesk AI is live: $URL" >> "$GITHUB_STEP_SUMMARY"
 
