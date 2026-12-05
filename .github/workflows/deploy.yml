@@ -34,7 +34,15 @@ jobs:
       - name: Register the Azure services this deployment uses (once per subscription)
         run: |
           for ns in Microsoft.Web Microsoft.ManagedIdentity Microsoft.ContainerRegistry Microsoft.Authorization Microsoft.KeyVault; do
-            az provider register --namespace "$ns" --wait
+            state=$(az provider show --namespace "$ns" --query registrationState -o tsv 2>&1) || state="unknown"
+            echo "$ns: $state"
+            if [ "$state" != "Registered" ]; then
+              if out=$(az provider register --namespace "$ns" --wait 2>&1); then
+                echo "$ns: registered"
+              else
+                echo "::warning title=register $ns::$(echo "$out" | tr -s '[:space:]' ' ' | cut -c1-400)"
+              fi
+            fi
           done
 
       - name: Resource group
