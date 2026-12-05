@@ -107,4 +107,4 @@ resource site 'Microsoft.Web/sites@2023-12-01' = if (deployApp) {
 output registryName string = registry.name
 output registryLoginServer string = registry.properties.loginServer
 output siteName string = siteName
-output appUrl string = deployApp ? 'https://${site.properties.defaultHostName}' : ''
+output appUrl string = deployApp ? 'https://${site!.properties.defaultHostName}' : ''
