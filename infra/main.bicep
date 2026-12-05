@@ -17,6 +17,8 @@ param keyVaultResourceGroup string
 param keyVaultUrl string
 param tenantId string = subscription().tenantId
 param deployApp bool = false
+@description('false if the identity smartdesk-ai-id was given Key Vault Secrets User on the vault by hand.')
+param assignVaultRole bool = true
 param imageTag string = 'latest'
 
 var acrPull = '7f951dda-4ed3-4680-a7ca-43fe172d538d'
@@ -51,7 +53,7 @@ resource pullRole 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
 }
 
 // The vault lives in another resource group, so its role assignment is a module scoped there.
-module vaultRole 'vault-role.bicep' = {
+module vaultRole 'vault-role.bicep' = if (assignVaultRole) {
   name: 'vault-role'
   scope: resourceGroup(keyVaultResourceGroup)
   params: {

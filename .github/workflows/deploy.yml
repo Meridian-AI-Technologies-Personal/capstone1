@@ -7,6 +7,10 @@ on:
         description: 'Azure region (blank = the AZURE_LOCATION variable, else eastus2)'
         required: false
         default: ''
+      assign_vault_role:
+        description: 'Let the deployment give the app read access to Key Vault (false if you did it by hand)'
+        required: false
+        default: 'true'
 
 permissions:
   id-token: write
@@ -15,6 +19,7 @@ permissions:
 env:
   RG: smartdesk-rg # the same group as the vault, Postgres and Redis; teardown deletes the app by name
   LOCATION: ${{ inputs.location || vars.AZURE_LOCATION || 'eastus2' }}
+  ASSIGN_VAULT_ROLE: ${{ inputs.assign_vault_role || 'true' }}
   KEY_VAULT_URL: ${{ vars.KEY_VAULT_URL }}
   KEY_VAULT_RG: ${{ vars.KEY_VAULT_RESOURCE_GROUP || 'smartdesk-rg' }}
 
@@ -58,8 +63,8 @@ jobs:
         run: |
           if ! az deployment group create -g "$RG" -f infra/main.bicep -o none -p \
             registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
-            keyVaultUrl="$KEY_VAULT_URL" deployApp=false location="$LOCATION" 2> err.txt; then
-            cat err.txt; bash .github/scripts/report_failure.sh "Pass 1"; exit 1
+            keyVaultUrl="$KEY_VAULT_URL" deployApp=false location="$LOCATION" assignVaultRole="$ASSIGN_VAULT_ROLE" 2> err.txt; then
+            cat err.txt; for d in main vault-role; do az deployment operation group list -g "$RG" -n "$d" --query "[?properties.provisioningState=='Failed'].properties.statusMessage" -o json >> inner.txt 2>/dev/null || true; done; bash .github/scripts/report_failure.sh "Pass 1"; exit 1
           fi
 
       - name: Build the image in Azure (no local Docker needed)
@@ -74,9 +79,9 @@ jobs:
         run: |
           if ! URL=$(az deployment group create -g "$RG" -f infra/main.bicep -p \
             registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
-            keyVaultUrl="$KEY_VAULT_URL" deployApp=true imageTag="$TAG" location="$LOCATION" \
+            keyVaultUrl="$KEY_VAULT_URL" deployApp=true imageTag="$TAG" location="$LOCATION" assignVaultRole="$ASSIGN_VAULT_ROLE" \
             --query properties.outputs.appUrl.value -o tsv 2> err.txt); then
-            cat err.txt; bash .github/scripts/report_failure.sh "Pass 2"; exit 1
+            cat err.txt; for d in main vault-role; do az deployment operation group list -g "$RG" -n "$d" --query "[?properties.provisioningState=='Failed'].properties.statusMessage" -o json >> inner.txt 2>/dev/null || true; done; bash .github/scripts/report_failure.sh "Pass 2"; exit 1
           fi
           echo "url=$URL" >> "$GITHUB_OUTPUT"
           echo "### SmartDesk AI is live: $URL" >> "$GITHUB_STEP_SUMMARY"
