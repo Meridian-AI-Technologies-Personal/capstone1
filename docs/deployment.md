@@ -1,0 +1,38 @@
+# Deploying to Azure Container Apps
+
+The app runs as one container. It holds no secrets: at start-up it signs in with a managed identity and reads them from Key Vault (see [operations.md](operations.md)). The vector index, saved conversations, ticket records and caches live in your existing Postgres and Redis.
+
+```
+GitHub Actions "deploy"
+  -> az acr build   (image built inside Azure)
+  -> Container App  (1 vCPU, 2 GiB, one copy, public HTTPS link)
+        |-- managed identity -> Key Vault (Secrets User) -> all settings
+        |-- Postgres (pgvector index, conversations, tickets)
+        |-- Redis (cache, rate limits)
+        `-- OpenAI, Jira (REST)
+```
+
+Everything is created in a separate group, `smartdesk-app-rg`, so deleting the demo never touches the vault, Postgres or Redis.
+
+## One-time setup
+
+1. **Sign-in for GitHub** (the same app registration as the CI tests): in Microsoft Entra ID, add a federated credential for this repository, branch `main`. Give it, on the subscription, **Contributor** and **User Access Administrator** (the deployment creates role assignments), or **Owner** on a personal subscription.
+2. **Repository variables:** `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `KEY_VAULT_URL`. Optional: `KEY_VAULT_RESOURCE_GROUP` (default `smartdesk-rg`) and `AZURE_LOCATION` (default `centralindia`).
+3. **Vector index in Postgres:** run `make build-kb` once from your machine (it needs the vault or `.env`). The container only reads it.
+4. **Vault contents:** `JIRA-BASE-URL`, `JIRA-USER-EMAIL`, `JIRA-API-TOKEN`, `JIRA-PROJECT-KEY`, `OPENAI-API-KEY`, `DATABASE-URL`, `REDIS-URL`. The deployment sets `JIRA_BACKEND=rest`, because the browser sign-in of the MCP backend cannot run in a container.
+5. **Network access:** the container must be allowed through the Postgres and Redis firewalls, and through the vault's if it has one. For a demo, allow Azure services on Postgres and Redis.
+
+## Deploy and remove
+
+- **Actions > deploy > Run workflow.** It creates the group, registry, identity and environment, builds the image, starts the app, waits for HTTP 200 and prints the link in the run summary. About 8 to 12 minutes the first time.
+- **Actions > teardown > Run workflow**, typing `smartdesk-app-rg`. This deletes only the app group.
+
+## Cost
+
+Container Apps is billed per second while it runs (one always-on copy is about 1 vCPU and 2 GiB, roughly 2 to 3 USD a day) and the registry is about 5 USD a month while it exists. A 15-minute demo followed by a teardown costs well under 1 USD in total. These are estimates; check the Azure pricing page for your region.
+
+## Troubleshooting
+
+- `az containerapp logs show -n smartdesk-ai -g smartdesk-app-rg --follow`
+- Page loads but answers fail: the vault role takes a minute or two to apply; also check the Postgres firewall.
+- First reply is slow: the reranker model loads on first use.

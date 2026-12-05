@@ -1,0 +1,25 @@
+name: teardown
+# Manual: removes the demo app and its registry. Deletes only smartdesk-app-rg; the vault, Postgres and
+# Redis live in another group and are not touched.
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type smartdesk-app-rg to confirm the deletion'
+        required: true
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  teardown:
+    if: ${{ inputs.confirm == 'smartdesk-app-rg' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - run: az group delete -n smartdesk-app-rg --yes

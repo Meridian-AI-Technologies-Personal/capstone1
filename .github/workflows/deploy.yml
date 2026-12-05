@@ -1,0 +1,64 @@
+name: deploy
+# Manual: Actions > deploy > Run workflow. Builds the image in Azure and runs it on Container Apps.
+on: workflow_dispatch
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  RG: smartdesk-app-rg # a separate group for the app only, so tearing it down never touches the data
+  LOCATION: ${{ vars.AZURE_LOCATION || 'centralindia' }}
+  KEY_VAULT_URL: ${{ vars.KEY_VAULT_URL }}
+  KEY_VAULT_RG: ${{ vars.KEY_VAULT_RESOURCE_GROUP || 'smartdesk-rg' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Names
+        run: |
+          VAULT_NAME=$(echo "$KEY_VAULT_URL" | sed -E 's#https://([^.]+)\..*#\1#')
+          SUFFIX=$(echo "${{ vars.AZURE_SUBSCRIPTION_ID }}" | tr -d '-' | cut -c1-8)
+          echo "VAULT_NAME=$VAULT_NAME" >> "$GITHUB_ENV"
+          echo "REGISTRY=smartdeskacr$SUFFIX" >> "$GITHUB_ENV"
+          echo "TAG=${GITHUB_SHA::8}" >> "$GITHUB_ENV"
+
+      - name: Resource group
+        run: az group create -n "$RG" -l "$LOCATION" -o none
+
+      - name: Pass 1, registry, identity and environment
+        run: |
+          az deployment group create -g "$RG" -f infra/main.bicep -o none -p \
+            registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
+            keyVaultUrl="$KEY_VAULT_URL" deployApp=false
+
+      - name: Build the image in Azure (no local Docker needed)
+        run: az acr build -r "$REGISTRY" -t "smartdesk-ai:$TAG" .
+
+      - name: Pass 2, the app
+        id: app
+        run: |
+          URL=$(az deployment group create -g "$RG" -f infra/main.bicep -p \
+            registryName="$REGISTRY" keyVaultName="$VAULT_NAME" keyVaultResourceGroup="$KEY_VAULT_RG" \
+            keyVaultUrl="$KEY_VAULT_URL" deployApp=true imageTag="$TAG" \
+            --query properties.outputs.appUrl.value -o tsv)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "### SmartDesk AI is live: $URL" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Smoke test
+        run: |
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "${{ steps.app.outputs.url }}" || true)
+            echo "attempt $i: HTTP $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "The app did not answer. Logs: az containerapp logs show -n smartdesk-ai -g $RG" && exit 1
