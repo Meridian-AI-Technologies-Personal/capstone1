@@ -83,7 +83,7 @@ resource site 'Microsoft.Web/sites@2023-12-01' = if (deployApp) {
       linuxFxVersion: 'DOCKER|${registry.properties.loginServer}/${appName}:${imageTag}'
       acrUseManagedIdentityCreds: true
       acrUserManagedIdentityID: identity.properties.clientId
-      alwaysOn: true
+      alwaysOn: planSku != 'F1' && planSku != 'D1' // the free and shared plans do not allow Always On
       webSocketsEnabled: true // the chat page needs web sockets
       http20Enabled: true
       ftpsState: 'Disabled'
