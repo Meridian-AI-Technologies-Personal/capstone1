@@ -1,20 +1,24 @@
 name: teardown
-# Manual: removes the demo app and its registry. Deletes only smartdesk-app-rg; the vault, Postgres and
-# Redis live in another group and are not touched.
+# Manual: removes the demo web app, its plan, its registry and its identity from smartdesk-rg.
+# It deletes those four things BY NAME and never the resource group, because the Key Vault, Postgres
+# and Redis live in the same group and must stay.
 on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'Type smartdesk-app-rg to confirm the deletion'
+        description: 'Type delete-app to confirm'
         required: true
 
 permissions:
   id-token: write
   contents: read
 
+env:
+  RG: smartdesk-rg
+
 jobs:
   teardown:
-    if: ${{ inputs.confirm == 'smartdesk-app-rg' }}
+    if: ${{ inputs.confirm == 'delete-app' }}
     runs-on: ubuntu-latest
     steps:
       - uses: azure/login@v2
@@ -22,4 +26,14 @@ jobs:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
-      - run: az group delete -n smartdesk-app-rg --yes
+
+      - name: Delete the web app, plan, registry and identity
+        run: |
+          SUFFIX=$(echo "${{ vars.AZURE_SUBSCRIPTION_ID }}" | tr -d '-' | cut -c1-8)
+          for site in $(az webapp list -g "$RG" --query "[?starts_with(name,'smartdesk-ai-')].name" -o tsv); do
+            echo "web app: $site"; az webapp delete -g "$RG" -n "$site"
+          done
+          az appservice plan delete -g "$RG" -n smartdesk-ai-plan --yes || true
+          az acr delete -g "$RG" -n "smartdeskacr$SUFFIX" --yes || true
+          az identity delete -g "$RG" -n smartdesk-ai-id || true
+          echo "Left in place:"; az resource list -g "$RG" --query "[].{name:name,type:type}" -o table

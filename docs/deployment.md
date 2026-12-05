@@ -12,7 +12,7 @@ GitHub Actions "deploy"
         `-- OpenAI, Jira (REST)
 ```
 
-Everything is created in a separate group, `smartdesk-app-rg`, so deleting the demo never touches the vault, Postgres or Redis.
+Everything is created in `smartdesk-rg`, next to the vault, Postgres and Redis. The deployment only adds resources (it never deletes any), and **teardown deletes only the app's own resources by name** (web app, plan, registry, identity), never the group.
 
 ## One-time setup
 
@@ -25,7 +25,7 @@ Everything is created in a separate group, `smartdesk-app-rg`, so deleting the d
 ## Deploy and remove
 
 - **Actions > deploy > Run workflow.** It creates the group, registry, identity and plan, builds the image, starts the web app, waits for HTTP 200 and prints the link in the run summary. About 8 to 12 minutes the first time.
-- **Actions > teardown > Run workflow**, typing `smartdesk-app-rg`. This deletes only the app group.
+- **Actions > teardown > Run workflow**, typing `delete-app`. This deletes the web app, plan, registry and identity, and leaves everything else in `smartdesk-rg`.
 
 ## Cost
 
@@ -33,7 +33,7 @@ The App Service plan is billed per hour while it exists, running or not (stoppin
 
 ## Troubleshooting
 
-- `az webapp log tail -g smartdesk-app-rg -n <site name>` (the site name is in the deployment output `siteName`; turn on container logging first with `az webapp log config -g smartdesk-app-rg -n <site name> --docker-container-logging filesystem`).
+- `az webapp log tail -g smartdesk-rg -n <site name>` (the site name is in the deployment output `siteName`; turn on container logging first with `az webapp log config -g smartdesk-rg -n <site name> --docker-container-logging filesystem`).
 - Page loads but answers fail: the vault role takes a minute or two to apply; also check the Postgres firewall.
 - First start is slow (a few minutes): the container loads the models; the setting allows up to 10 minutes.
 - First reply is slow: the reranker model loads on first use.

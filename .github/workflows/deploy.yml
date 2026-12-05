@@ -7,7 +7,7 @@ permissions:
   contents: read
 
 env:
-  RG: smartdesk-app-rg # a separate group for the app only, so tearing it down never touches the data
+  RG: smartdesk-rg # the same group as the vault, Postgres and Redis; teardown deletes the app by name
   LOCATION: ${{ vars.AZURE_LOCATION || 'eastus2' }}
   KEY_VAULT_URL: ${{ vars.KEY_VAULT_URL }}
   KEY_VAULT_RG: ${{ vars.KEY_VAULT_RESOURCE_GROUP || 'smartdesk-rg' }}
