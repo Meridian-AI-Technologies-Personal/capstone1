@@ -1,7 +1,7 @@
-// SmartDesk AI on Azure App Service (Web App for Containers).
-// Creates: a container registry, a managed identity, an App Service plan and the web app. The identity
-// may pull images and read secrets from your EXISTING Key Vault; nothing else (Postgres, Redis, the
-// vault) is created or touched here.
+// SmartDesk AI on Azure Container Apps.
+// Creates: Log Analytics, a container registry, a managed identity, a Container Apps environment and
+// the app. The identity may pull images and read secrets from your EXISTING Key Vault; nothing else
+// (Postgres, Redis, the vault) is created or touched here.
 //
 // Deployed in two passes by .github/workflows/deploy.yml: first with deployApp=false (so the registry
 // exists), then, after the image is built into it, with deployApp=true.
@@ -18,12 +18,15 @@ param keyVaultUrl string
 param tenantId string = subscription().tenantId
 param deployApp bool = false
 param imageTag string = 'latest'
-@description('B2 (2 cores, 3.5 GB) is the smallest size that runs the reranker comfortably.')
-param planSku string = 'B2'
 
 var acrPull = '7f951dda-4ed3-4680-a7ca-43fe172d538d'
 var secretsUser = '4633458b-17de-40ea-b6fe-8be2ec6c1cbc'
-var siteName = '${appName}-${uniqueString(resourceGroup().id)}'
+
+resource logs 'Microsoft.OperationalInsights/workspaces@2023-09-01' = {
+  name: '${appName}-logs'
+  location: location
+  properties: { sku: { name: 'PerGB2018' }, retentionInDays: 30 }
+}
 
 resource registry 'Microsoft.ContainerRegistry/registries@2023-07-01' = {
   name: registryName
@@ -58,53 +61,63 @@ module vaultRole 'vault-role.bicep' = {
   }
 }
 
-resource plan 'Microsoft.Web/serverfarms@2023-12-01' = {
-  name: '${appName}-plan'
+resource environment 'Microsoft.App/managedEnvironments@2024-03-01' = {
+  name: '${appName}-env'
   location: location
-  kind: 'linux'
-  sku: { name: planSku }
-  properties: { reserved: true }
+  properties: {
+    appLogsConfiguration: {
+      destination: 'log-analytics'
+      logAnalyticsConfiguration: {
+        customerId: logs.properties.customerId
+        sharedKey: logs.listKeys().primarySharedKey
+      }
+    }
+  }
 }
 
-resource site 'Microsoft.Web/sites@2023-12-01' = if (deployApp) {
-  name: siteName
+resource app 'Microsoft.App/containerApps@2024-03-01' = if (deployApp) {
+  name: appName
   location: location
-  kind: 'app,linux,container'
   identity: {
     type: 'UserAssigned'
     userAssignedIdentities: { '${identity.id}': {} }
   }
   dependsOn: [pullRole, vaultRole]
   properties: {
-    serverFarmId: plan.id
-    httpsOnly: true
-    clientAffinityEnabled: true // the chat keeps a live connection to one copy
-    siteConfig: {
-      linuxFxVersion: 'DOCKER|${registry.properties.loginServer}/${appName}:${imageTag}'
-      acrUseManagedIdentityCreds: true
-      acrUserManagedIdentityID: identity.properties.clientId
-      alwaysOn: planSku != 'F1' && planSku != 'D1' // the free and shared plans do not allow Always On
-      webSocketsEnabled: true // the chat page needs web sockets
-      http20Enabled: true
-      ftpsState: 'Disabled'
-      minTlsVersion: '1.2'
-      appSettings: [
-        { name: 'WEBSITES_PORT', value: '8000' }
-        { name: 'WEBSITES_ENABLE_APP_SERVICE_STORAGE', value: 'false' }
-        { name: 'WEBSITES_CONTAINER_START_TIME_LIMIT', value: '600' } // allow time to load the models
-        { name: 'KEY_VAULT_URL', value: keyVaultUrl }
-        { name: 'KEY_VAULT_INTERACTIVE', value: 'false' }
-        { name: 'AZURE_TENANT_ID', value: tenantId }
-        // Tells Azure which identity to use; DefaultAzureCredential reads it for managed identity.
-        { name: 'AZURE_CLIENT_ID', value: identity.properties.clientId }
-        // The browser sign-in of the MCP backend cannot run in a container: use Jira's REST API.
-        { name: 'JIRA_BACKEND', value: 'rest' }
+    managedEnvironmentId: environment.id
+    configuration: {
+      activeRevisionsMode: 'Single'
+      ingress: {
+        external: true
+        targetPort: 8000
+        transport: 'auto'
+        stickySessions: { affinity: 'sticky' } // the chat keeps a live connection to one copy
+      }
+      registries: [{ server: registry.properties.loginServer, identity: identity.id }]
+    }
+    template: {
+      containers: [
+        {
+          name: appName
+          image: '${registry.properties.loginServer}/${appName}:${imageTag}'
+          resources: { cpu: json('1.0'), memory: '2Gi' }
+          env: [
+            { name: 'KEY_VAULT_URL', value: keyVaultUrl }
+            { name: 'KEY_VAULT_INTERACTIVE', value: 'false' }
+            { name: 'AZURE_TENANT_ID', value: tenantId }
+            // Tells Azure which identity to use; DefaultAzureCredential reads it for managed identity.
+            { name: 'AZURE_CLIENT_ID', value: identity.properties.clientId }
+            // The browser sign-in of the MCP backend cannot run in a container: use Jira's REST API.
+            { name: 'JIRA_BACKEND', value: 'rest' }
+          ]
+        }
       ]
+      scale: { minReplicas: 1, maxReplicas: 1 } // always on: one copy runs all the time
     }
   }
 }
 
 output registryName string = registry.name
 output registryLoginServer string = registry.properties.loginServer
-output siteName string = siteName
-output appUrl string = deployApp ? 'https://${site!.properties.defaultHostName}' : ''
+output identityPrincipalId string = identity.properties.principalId
+output appUrl string = deployApp ? 'https://${app!.properties.configuration.ingress.fqdn}' : ''
