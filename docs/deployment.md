@@ -1,11 +1,11 @@
-# Deploying to Azure Container Apps
+# Deploying to Azure App Service (Web App for Containers)
 
 The app runs as one container. It holds no secrets: at start-up it signs in with a managed identity and reads them from Key Vault (see [operations.md](operations.md)). The vector index, saved conversations, ticket records and caches live in your existing Postgres and Redis.
 
 ```
 GitHub Actions "deploy"
   -> az acr build   (image built inside Azure)
-  -> Container App  (1 vCPU, 2 GiB, one copy, public HTTPS link)
+  -> Web App        (B2 plan: 2 cores, 3.5 GB, always on, web sockets on, public HTTPS link)
         |-- managed identity -> Key Vault (Secrets User) -> all settings
         |-- Postgres (pgvector index, conversations, tickets)
         |-- Redis (cache, rate limits)
@@ -24,15 +24,16 @@ Everything is created in a separate group, `smartdesk-app-rg`, so deleting the d
 
 ## Deploy and remove
 
-- **Actions > deploy > Run workflow.** It creates the group, registry, identity and environment, builds the image, starts the app, waits for HTTP 200 and prints the link in the run summary. About 8 to 12 minutes the first time.
+- **Actions > deploy > Run workflow.** It creates the group, registry, identity and plan, builds the image, starts the web app, waits for HTTP 200 and prints the link in the run summary. About 8 to 12 minutes the first time.
 - **Actions > teardown > Run workflow**, typing `smartdesk-app-rg`. This deletes only the app group.
 
 ## Cost
 
-Container Apps is billed per second while it runs (one always-on copy is about 1 vCPU and 2 GiB, roughly 2 to 3 USD a day) and the registry is about 5 USD a month while it exists. A 15-minute demo followed by a teardown costs well under 1 USD in total. These are estimates; check the Azure pricing page for your region.
+The App Service plan is billed per hour while it exists, running or not (stopping the app does not stop the charge; deleting the plan does). A Linux B2 plan is roughly 0.07 USD an hour (about 1.70 USD a day, 55 USD a month) and the registry is about 5 USD a month. A 15-minute demo followed by a teardown costs well under 1 USD. These are estimates; check the Azure pricing page for your region. A new subscription may have no quota for B-series plans in a region: if the deployment says so, pick another region with `AZURE_LOCATION` or request quota.
 
 ## Troubleshooting
 
-- `az containerapp logs show -n smartdesk-ai -g smartdesk-app-rg --follow`
+- `az webapp log tail -g smartdesk-app-rg -n <site name>` (the site name is in the deployment output `siteName`; turn on container logging first with `az webapp log config -g smartdesk-app-rg -n <site name> --docker-container-logging filesystem`).
 - Page loads but answers fail: the vault role takes a minute or two to apply; also check the Postgres firewall.
+- First start is slow (a few minutes): the container loads the models; the setting allows up to 10 minutes.
 - First reply is slow: the reranker model loads on first use.
