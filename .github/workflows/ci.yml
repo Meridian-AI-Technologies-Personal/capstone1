@@ -37,6 +37,25 @@ jobs:
       - name: Check the vault is reachable
         if: ${{ env.AZURE_CLIENT_ID != '' }}
         run: python scripts/check_keyvault.py
+      # The live retrieval tests read local search indexes (.chroma, .bm25), which a fresh machine does not
+      # have. Build them here, but NEVER touch the shared Postgres index: DATABASE_URL is blanked for this
+      # step (a real environment variable beats the vault), so only the local indexes are written.
+      # The embeddings are cached between runs, so OpenAI is only paid again when the knowledge base,
+      # the chunking or the embedding model changes.
+      - name: Cache the local search indexes
+        if: ${{ env.AZURE_CLIENT_ID != '' }}
+        uses: actions/cache@v4
+        with:
+          path: |
+            .chroma
+            .bm25
+            data/embedding_cache
+          key: indexes-${{ hashFiles('kb/raw/**', 'app/rag/**', 'app/core/config.py') }}
+      - name: Build the local search indexes (not Postgres)
+        if: ${{ env.AZURE_CLIENT_ID != '' }}
+        env:
+          DATABASE_URL: ""
+        run: python -m scripts.build_kb
       - name: Tests (real services when signed in)
         run: make test
 
