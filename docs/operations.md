@@ -37,6 +37,17 @@ Instead of keeping secrets in `.env`, store them in an Azure Key Vault and set o
 - **Check:** `python scripts/check_keyvault.py` lists which secrets match a setting and which expected ones are missing. It never prints a value.
 - **Tests:** with `KEY_VAULT_URL` set, the tests that need real services (live retrieval and the Postgres tests) read `OPENAI-API-KEY` and `DATABASE-URL` from the vault; without it they skip.
 
+### Running the tests in GitHub Actions
+
+The workflow in `.github/workflows/ci.yml` signs in to Azure with OpenID Connect (no stored password), then the tests read their keys from the vault, so the real-service tests run. One-time setup:
+
+1. In Microsoft Entra ID, create an app registration and add a **federated credential** (scenario: GitHub Actions) for this repository and the `main` branch (and `pull_request` if wanted).
+2. Give that app the **Key Vault Secrets User** role on the vault.
+3. Allow the runner to reach the services. The vault and the Postgres server have firewalls: add the runner's access (for Postgres, a firewall rule for GitHub-hosted runners, or use a self-hosted runner).
+4. In the repository, add these **variables**: `AZURE_CLIENT_ID` (the app's client ID), `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID` and `KEY_VAULT_URL`.
+
+Without the variables the sign-in is skipped and the real-service tests skip themselves.
+
 ## Optional shared services
 
 Set `DATABASE_URL` (Postgres) to keep conversations, ticket records, the token log, the embedding cache and the vector index there (pgvector). Set `REDIS_URL` for caches and counters. Leave them blank to use local files and memory. If a configured service cannot be reached, the app logs a warning and uses the local equivalent, and search falls back to keywords if the vector database is down.

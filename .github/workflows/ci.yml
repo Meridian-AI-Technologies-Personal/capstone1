@@ -1,15 +1,44 @@
 name: ci
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
+
+# Needed for the passwordless Azure sign-in (OpenID Connect): no secret is stored in GitHub.
+permissions:
+  id-token: write
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      # Set these as repository VARIABLES (Settings > Secrets and variables > Actions > Variables).
+      # They are identifiers, not secrets. See docs/operations.md, "Running the tests in GitHub Actions".
+      AZURE_CLIENT_ID: ${{ vars.AZURE_CLIENT_ID }}
+      AZURE_TENANT_ID: ${{ vars.AZURE_TENANT_ID }}
+      AZURE_SUBSCRIPTION_ID: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      KEY_VAULT_URL: ${{ vars.KEY_VAULT_URL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -e ".[dev]"
+      - run: pip install -e ".[dev,azure]"
       - run: make lint
-      - run: make test
-      # The evaluations (`make eval`, `make eval-answers`) call OpenAI and need a key, so they are run by
+
+      # With the variables set, the job signs in to Azure and the tests read OPENAI-API-KEY and the
+      # database address from Key Vault, so the real-service tests run. Without them (a fork, or a
+      # clone with no vault) the sign-in is skipped and those tests skip themselves.
+      - name: Sign in to Azure
+        if: ${{ env.AZURE_CLIENT_ID != '' }}
+        uses: azure/login@v2
+        with:
+          client-id: ${{ env.AZURE_CLIENT_ID }}
+          tenant-id: ${{ env.AZURE_TENANT_ID }}
+          subscription-id: ${{ env.AZURE_SUBSCRIPTION_ID }}
+      - name: Check the vault is reachable
+        if: ${{ env.AZURE_CLIENT_ID != '' }}
+        run: python scripts/check_keyvault.py
+      - name: Tests (real services when signed in)
+        run: make test
+
+      # The evaluations (`make eval`, `make eval-answers`) are long and cost tokens, so they are run by
       # hand and their results are recorded in docs/eval/ (see the README), not gated here.
