@@ -57,7 +57,14 @@ jobs:
           DATABASE_URL: ""
         run: python -m scripts.build_kb
       - name: Tests (real services when signed in)
-        run: make test
+        shell: bash
+        run: make test 2>&1 | tee test.log
+      # Show every skipped test and its reason on the run page, so a skip is never a mystery.
+      - name: List skipped tests
+        if: ${{ always() }}
+        run: |
+          grep -E '^SKIPPED' test.log | while read -r line; do echo "::warning title=skipped::$line"; done
+          echo "skipped: $(grep -cE '^SKIPPED' test.log || true)"
 
       # The evaluations (`make eval`, `make eval-answers`) are long and cost tokens, so they are run by
       # hand and their results are recorded in docs/eval/ (see the README), not gated here.
