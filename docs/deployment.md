@@ -16,7 +16,7 @@ Everything is created in a separate group, `smartdesk-app-rg`, so deleting the d
 
 ## One-time setup
 
-1. **Sign-in for GitHub** (the same app registration as the CI tests): in Microsoft Entra ID, add a federated credential for this repository, branch `main`. Give it, on the subscription, **Contributor** and **User Access Administrator** (the deployment creates role assignments), or **Owner** on a personal subscription.
+1. **Sign-in for GitHub** (the same app registration as the CI tests): in Microsoft Entra ID, add a federated credential for this repository, branch `main`. Choose the scenario **Other issuer** (issuer `https://token.actions.githubusercontent.com`, audience `api://AzureADTokenExchange`) with the explicit subject `repo:<owner>@<owner id>/<repo>@<repo id>:ref:refs/heads/main`: newer GitHub accounts put numeric IDs in the subject. If sign-in fails with AADSTS700213, the failed run's log prints the exact subject to use. Give it, on the subscription, **Contributor** and **User Access Administrator** (the deployment creates role assignments), or **Owner** on a personal subscription.
 2. **Repository variables:** `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID`, `KEY_VAULT_URL`. Optional: `KEY_VAULT_RESOURCE_GROUP` (default `smartdesk-rg`) and `AZURE_LOCATION` (default `centralindia`).
 3. **Vector index in Postgres:** run `make build-kb` once from your machine (it needs the vault or `.env`). The container only reads it.
 4. **Vault contents:** `JIRA-BASE-URL`, `JIRA-USER-EMAIL`, `JIRA-API-TOKEN`, `JIRA-PROJECT-KEY`, `OPENAI-API-KEY`, `DATABASE-URL`, `REDIS-URL`. The deployment sets `JIRA_BACKEND=rest`, because the browser sign-in of the MCP backend cannot run in a container.
