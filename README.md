@@ -57,6 +57,10 @@ Only `OPENAI_API_KEY` is required. Everything else has a default. The full list 
 
 ## Architecture
 
+![SmartDesk AI at a glance: how a message travels from the employee through the web chat, guardrails and agent to the answer search or Jira, with Postgres, Redis and Key Vault behind it](docs/images/architecture-sketch.svg)
+
+The detailed view, with every component and its local fallback:
+
 ```mermaid
 flowchart LR
     U["Employee"] --> WEB["Web chat (Chainlit)"]
