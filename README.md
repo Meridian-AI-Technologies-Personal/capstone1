@@ -7,6 +7,10 @@ A first-line IT and HR help desk agent for a fictional company, Meridian Technol
 - **Tickets.** Create, check status, update and duplicate refusal on Jira, with confirmation enforced in code.
 - **Interfaces.** Web chat (Chainlit) and terminal. Conversation flows are in [docs/sample-conversations.md](docs/sample-conversations.md).
 
+## Demo
+
+**[Watch the 5-minute demo on Loom](https://www.loom.com/share/05e8b520ec1646d2abf57eb94fd339f5)**: the architecture, then a live walkthrough of answers with sources, escalation to Jira tickets, ticket status, and the Azure deployment.
+
 ## Quick start
 
 Requirements: Python 3.11 or later and an OpenAI API key. A Jira Cloud project is needed only for live tickets.
