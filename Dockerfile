@@ -8,12 +8,17 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# CPU-only PyTorch first: the default wheel pulls several GB of GPU libraries the reranker never uses.
-RUN pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Install the exact versions tested locally (uv.lock), not whatever is newest today: an unpinned build
+# once pulled an OpenTelemetry release that broke Chainlit's start-up.
+COPY pyproject.toml uv.lock ./
+RUN pip install uv && uv export --frozen --no-hashes --no-dev --extra azure --no-emit-project -o /tmp/constraints.txt
 
-COPY pyproject.toml ./
+# CPU-only PyTorch first, at the locked version: the default wheel pulls several GB of GPU libraries
+# the reranker never uses. The +cpu build still satisfies the lock's torch pin.
+RUN pip install "torch==$(grep -E '^torch==' /tmp/constraints.txt | cut -d= -f3 | cut -d' ' -f1)" --index-url https://download.pytorch.org/whl/cpu
+
 COPY app ./app
-RUN pip install -e ".[azure]"
+RUN pip install -c /tmp/constraints.txt -e ".[azure]"
 
 # Bake in the reranker model (about 90 MB) so the container never downloads anything when it starts.
 RUN python -c "from sentence_transformers import CrossEncoder; CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2')"
