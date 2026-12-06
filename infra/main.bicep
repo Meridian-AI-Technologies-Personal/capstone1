@@ -22,7 +22,7 @@ param assignVaultRole bool = true
 param imageTag string = 'latest'
 
 var acrPull = '7f951dda-4ed3-4680-a7ca-43fe172d538d'
-var secretsUser = '4633458b-17de-40ea-b6fe-8be2ec6c1cbc'
+var secretsUser = '4633458b-17de-408a-b874-0445c86b69e6'
 
 resource logs 'Microsoft.OperationalInsights/workspaces@2023-09-01' = {
   name: '${appName}-logs'
