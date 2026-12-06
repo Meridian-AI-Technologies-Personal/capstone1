@@ -27,10 +27,7 @@ COPY chainlit.md ./
 
 # The keyword index needs no key and no network. The vector index lives in Postgres (built once with
 # `make build-kb`, see docs/deployment.md).
-RUN python -c "from app.core.config import get_settings; \
-from app.rag.ingest import build_bm25_index, load_documents; \
-from app.rag.retriever import bm25_file; \
-print(build_bm25_index(load_documents(), bm25_file(get_settings())), 'chunks')"
+RUN python scripts/build_bm25.py
 
 RUN useradd --create-home app && mkdir -p data && chown -R app:app /app
 USER app
